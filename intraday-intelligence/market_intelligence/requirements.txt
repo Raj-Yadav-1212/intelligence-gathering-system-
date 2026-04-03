@@ -1,0 +1,12 @@
+feedparser>=6.0
+yfinance>=0.2.40
+requests>=2.31
+beautifulsoup4>=4.12
+python-dateutil>=2.8
+gnews>=0.3
+langchain>=0.3
+langchain-community>=0.3
+langgraph>=0.2
+streamlit>=1.35
+duckduckgo-search>=6.0
+nsepython>=2.9

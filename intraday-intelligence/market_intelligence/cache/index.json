@@ -1,0 +1,89 @@
+[
+  {
+    "id": "20260403_094542_9315be",
+    "tickers": [
+      "RELIANCE",
+      "TCS",
+      "INFY",
+      "HDFCBANK"
+    ],
+    "generated_at": "2026-04-03 09:45 UTC",
+    "signal": "NEUTRAL",
+    "news_count": 160,
+    "path": "C:\\Users\\User\\intelligence-gathering-system-\\intraday-intelligence\\market_intelligence\\cache\\reports\\20260403_094542_9315be.json"
+  },
+  {
+    "id": "20260329_101336_31cf29",
+    "tickers": [
+      "RELIANCE",
+      "INFY"
+    ],
+    "generated_at": "2026-03-29 10:13 UTC",
+    "signal": "NEUTRAL",
+    "news_count": 135,
+    "path": "C:\\Users\\User\\intelligence-gathering-system-\\intraday-intelligence\\market_intelligence\\cache\\reports\\20260329_101336_31cf29.json"
+  },
+  {
+    "id": "20260329_044544_6fcbf4",
+    "tickers": [
+      "RELIANCE",
+      "TCS",
+      "INFY",
+      "HDFCBANK",
+      "ICICIBANK",
+      "SBI",
+      "WIPRO",
+      "HINDUNILVR"
+    ],
+    "generated_at": "2026-03-29 04:45 UTC",
+    "signal": "NEUTRAL",
+    "news_count": 122,
+    "path": "C:\\Users\\User\\intelligence-gathering-system-\\intraday-intelligence\\market_intelligence\\cache\\reports\\20260329_044544_6fcbf4.json"
+  },
+  {
+    "id": "20260329_043023_e31737",
+    "tickers": [
+      "RELIANCE",
+      "INFY",
+      "HDFCBANK",
+      "ICICIBANK",
+      "SBI",
+      "WIPRO",
+      "HINDUNILVR"
+    ],
+    "generated_at": "2026-03-29 04:30 UTC",
+    "signal": "NEUTRAL",
+    "news_count": 130,
+    "path": "C:\\Users\\User\\intelligence-gathering-system-\\intraday-intelligence\\market_intelligence\\cache\\reports\\20260329_043023_e31737.json"
+  },
+  {
+    "id": "20260329_040515_6fcbf4",
+    "tickers": [
+      "RELIANCE",
+      "TCS",
+      "INFY",
+      "HDFCBANK",
+      "ICICIBANK",
+      "SBI",
+      "WIPRO",
+      "HINDUNILVR"
+    ],
+    "generated_at": "2026-03-29 04:05 UTC",
+    "signal": "NEUTRAL",
+    "news_count": 131,
+    "path": "C:\\Users\\User\\intelligence-gathering-system-\\intraday-intelligence\\market_intelligence\\cache\\reports\\20260329_040515_6fcbf4.json"
+  },
+  {
+    "id": "20260328_155229_9315be",
+    "tickers": [
+      "RELIANCE",
+      "TCS",
+      "INFY",
+      "HDFCBANK"
+    ],
+    "generated_at": "2026-03-28 15:52 UTC",
+    "signal": "NEUTRAL",
+    "news_count": 162,
+    "path": "C:\\Users\\User\\intelligence-gathering-system-\\intraday-intelligence\\market_intelligence\\cache\\reports\\20260328_155229_9315be.json"
+  }
+]

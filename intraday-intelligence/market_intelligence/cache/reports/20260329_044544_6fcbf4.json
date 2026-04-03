@@ -1,0 +1,552 @@
+{
+  "generated_at": "2026-03-29 04:45 UTC",
+  "market_overview": {
+    "signal": "NEUTRAL",
+    "score": -0.264,
+    "total_news_items": 122,
+    "nifty_pcr": 0,
+    "banknifty_pcr": 0,
+    "nifty_oc_sentiment": "BEARISH"
+  },
+  "watchlist_signals": {
+    "RELIANCE": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "RELIANCE",
+        "current_price": 1348.1,
+        "previous_close": 1413.1,
+        "day_high": 1404.7,
+        "day_low": 1345.0,
+        "volume": 23256522,
+        "avg_volume": 13872842,
+        "market_cap": 18243125248000,
+        "pe_ratio": 21.931023,
+        "52w_high": 1611.8,
+        "52w_low": 1114.85,
+        "sector": "Energy",
+        "industry": "Oil & Gas Refining & Marketing"
+      },
+      "options": {
+        "symbol": "RELIANCE",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:53:52.699041+00:00"
+      },
+      "top_news": []
+    },
+    "TCS": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "TCS",
+        "current_price": 2389.8,
+        "previous_close": 2377.4,
+        "day_high": 2422.1,
+        "day_low": 2385.0,
+        "volume": 4976257,
+        "avg_volume": 3600087,
+        "market_cap": 8646505267200,
+        "pe_ratio": 18.115524,
+        "52w_high": 3710.0,
+        "52w_low": 2350.2,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "TCS",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:53:53.483994+00:00"
+      },
+      "top_news": []
+    },
+    "INFY": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "INFY",
+        "current_price": 1269.7,
+        "previous_close": 1279.1,
+        "day_high": 1294.8,
+        "day_low": 1263.2,
+        "volume": 13087754,
+        "avg_volume": 11221460,
+        "market_cap": 5137977311232,
+        "pe_ratio": 17.513103,
+        "52w_high": 1728.0,
+        "52w_low": 1215.1,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "INFY",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:53:52.294273+00:00"
+      },
+      "top_news": []
+    },
+    "HDFCBANK": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "HDFCBANK",
+        "current_price": 756.2,
+        "previous_close": 782.3,
+        "day_high": 774.9,
+        "day_low": 754.55,
+        "volume": 65471707,
+        "avg_volume": 34341753,
+        "market_cap": 11640412045312,
+        "pe_ratio": 16.864407,
+        "52w_high": 1020.5,
+        "52w_low": 754.55,
+        "sector": "Financial Services",
+        "industry": "Banks - Regional"
+      },
+      "options": {
+        "symbol": "HDFCBANK",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:53:54.331778+00:00"
+      },
+      "top_news": []
+    },
+    "ICICIBANK": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "ICICIBANK",
+        "current_price": 1233.8,
+        "previous_close": 1259.7,
+        "day_high": 1260.9,
+        "day_low": 1230.1,
+        "volume": 23629833,
+        "avg_volume": 14581032,
+        "market_cap": 8833807155200,
+        "pe_ratio": 16.834494,
+        "52w_high": 1500.0,
+        "52w_low": 1230.1,
+        "sector": "Financial Services",
+        "industry": "Banks - Regional"
+      },
+      "options": {
+        "symbol": "ICICIBANK",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:53:53.885439+00:00"
+      },
+      "top_news": []
+    },
+    "SBI": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "SBI",
+        "current_price": null,
+        "previous_close": null,
+        "day_high": null,
+        "day_low": null,
+        "volume": null,
+        "avg_volume": null,
+        "market_cap": null,
+        "pe_ratio": null,
+        "52w_high": null,
+        "52w_low": null,
+        "sector": "",
+        "industry": ""
+      },
+      "options": {},
+      "top_news": []
+    },
+    "WIPRO": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "WIPRO",
+        "current_price": 191.6,
+        "previous_close": 189.05,
+        "day_high": 192.29,
+        "day_low": 187.9,
+        "volume": 26266400,
+        "avg_volume": 15114011,
+        "market_cap": 2008954699776,
+        "pe_ratio": 15.17023,
+        "52w_high": 274.7,
+        "52w_low": 187.68,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {},
+      "top_news": []
+    },
+    "HINDUNILVR": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "HINDUNILVR",
+        "current_price": 2074.4,
+        "previous_close": 2134.8,
+        "day_high": 2127.0,
+        "day_low": 2069.5,
+        "volume": 2788899,
+        "avg_volume": 1556514,
+        "market_cap": 4874699800576,
+        "pe_ratio": 48.30927,
+        "52w_high": 2750.0,
+        "52w_low": 2069.0,
+        "sector": "Consumer Defensive",
+        "industry": "Household & Personal Products"
+      },
+      "options": {},
+      "top_news": []
+    }
+  },
+  "general_news": [
+    {
+      "title": "SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.8,
+      "final_score": 0.2822,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "Vedanta to split into five companies next month: Report",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-to-split-into-five-companies-next-month-report/articleshow/129874502.cms",
+      "sentiment": 0.8,
+      "final_score": 0.0644,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 2 impact keywords",
+      "freshness": 0.9,
+      "published": "06:53 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI NIFTY 1D Rate ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": 0.0347,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies ahead",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/silver-lining-to-market-crash-analysts-say-nifty-now-at-fair-valuations-after-9-march-selloff-what-lies-ahead/articleshow/129858631.cms",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.01,
+      "published": "09:39 28-Mar"
+    },
+    {
+      "title": "ETMarkets Smart Talk | Bharat investors to drive next growth wave in wealth management: Nilesh Naik",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/expert-view/etmarkets-smart-talk-bharat-investors-to-drive-next-growth-wave-in-wealth-management-nilesh-naik/articleshow/129858519.cms",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.01,
+      "published": "09:34 28-Mar"
+    },
+    {
+      "title": "Ajanta Pharma, Sun Pharma poised to tap GLP-1 opportunity amid market shift: Siddhartha Khemka",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ajanta-pharma-sun-pharma-poised-to-tap-glp-1-opportunity-amid-market-shift-siddhartha-khemka/articleshow/129858466.cms",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.0,
+      "published": "09:27 28-Mar"
+    },
+    {
+      "title": "Tesla, NVIDIA, Microsoft to Apple: Magnificent 7 stocks market cap crashes $1.72 trillion during US-Iran war",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/tesla-nvidia-microsoft-to-apple-magnificent-7-stocks-market-cap-crashes-1-72-trillion-during-us-iran-war-us-stocks-11774666243371.html",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.01,
+      "published": "09:34 28-Mar"
+    },
+    {
+      "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.01,
+      "published": "04:09 28-Mar"
+    },
+    {
+      "title": "Stock market holidays 2026: NSE, BSE closed for 3 days in next 6 days of March? Here's what you need to know - MSN",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVlFmWWV0NHczTzNHd2RsWHZtM3VTV05zTDlWTVVFbWRUQ1dZbGVFcEVqUXdKcHlsR2dCMVA4QURoeTdKUDBDNFFQVWpicXIwYWZCVWk4N21TYXVoMnZsSzhxUGhIT0Z1dmwxWWxnNzRETTZUWFd1WmRuRlJPZ090aXo4eFo2TlNDVDVWZVBZd0JwbVlZV2V1aGZhaV9XOWZfaVIzY1VIaXFJWEZsbVdkYzlFZ0o5bi1hLUVOb0pKLXR2XzN6cklteFVtbWJiOUp3dUM2U0VVMU5wbW9IR0R2NGl2NGhBTUlxLU5OZWh3?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.04,
+      "published": "04:57 28-Mar"
+    },
+    {
+      "title": "SBI Funds Management IPO plan: How its mutual fund business rose to the top",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/ipo/sbi-mutual-fund-ipo-plan-how-it-became-india-largest-fund-house-11774687453377.html",
+      "sentiment": 0.8,
+      "final_score": -0.0001,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 0.9,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "Ramky Infrastructure Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/CTW_533262_29320269816_CLOSURE_TRADING_WINDOW_WebXMLFile_20260329_090822445.xml",
+      "sentiment": 0.0,
+      "final_score": -0.0124,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.22,
+      "published": "09:08 29-Mar"
+    },
+    {
+      "title": "Stocks to buy under  \u20b9100: Sumeet Bagadia recommends three stocks to buy on Monday - 30 March 2026",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-100-sumeet-bagadia-recommends-three-stocks-to-buy-on-monday-30-march-2026-11774754947045.html",
+      "sentiment": 0.8,
+      "final_score": -0.0369,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.0,
+      "published": "09:20 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series-6(3668 days)-RP-DP",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series-6(3668 days)-RP-G",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series - 6(3668 days) -DP-DP",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series-6(3668 days)-DP-G",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI SILVER ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Nifty Midcap150 Momentum 50 ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI ETF Consumption",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI Nifty50 Equal Weight ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI-ETF Nifty 50",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI-ETF 10 YEAR GILT",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI - ETF Quality - SBI-ETF Quality",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI ETF IT",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI-ETF Nifty Next 50",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI-ETF Gold",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - DP-IDCW RO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - DP - IDCW PO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - DP - GO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - RP-IDCW RO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0445,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    }
+  ]
+}

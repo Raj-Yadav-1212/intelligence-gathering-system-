@@ -1,0 +1,651 @@
+{
+  "generated_at": "2026-03-28 15:52 UTC",
+  "market_overview": {
+    "signal": "NEUTRAL",
+    "score": -0.237,
+    "total_news_items": 162,
+    "nifty_pcr": 0,
+    "banknifty_pcr": 0,
+    "nifty_oc_sentiment": "BEARISH"
+  },
+  "watchlist_signals": {
+    "RELIANCE": {
+      "signal": "WATCH",
+      "score": -0.4391,
+      "confidence": 0.344,
+      "news_count": 7,
+      "summary": "RELIANCE shows a WATCH signal (score: -0.44) based on 7 news items from Google News. Sentiment is broadly negative. Top headlines: Silver lining to market crash? Analysts say Nifty now at fair valuations after 9; Reliance Industries Ltd Stock: Diversified Giant Faces Recent Pressure Amid Jio ; RIL shares drop 4.6%; market valuation erodes by Rs 87,014 cr - BizzBuzz.",
+      "price": {
+        "symbol": "RELIANCE",
+        "current_price": 1348.1,
+        "previous_close": 1413.1,
+        "day_high": 1404.7,
+        "day_low": 1345.0,
+        "volume": 23256522,
+        "avg_volume": 13872842,
+        "market_cap": 18243125248000,
+        "pe_ratio": 21.931023,
+        "52w_high": 1611.8,
+        "52w_low": 1114.85,
+        "sector": "Energy",
+        "industry": "Oil & Gas Refining & Marketing"
+      },
+      "options": {
+        "symbol": "RELIANCE",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-28T15:47:15.331219+00:00"
+      },
+      "top_news": [
+        {
+          "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.5803,
+          "reason": "Rule-based: 0\u2191 2\u2193 signals, 0 impact keywords",
+          "freshness": 0.51,
+          "published": "04:09 28-Mar"
+        },
+        {
+          "title": "Reliance Industries Ltd Stock: Diversified Giant Faces Recent Pressure Amid Jio Delays and O2C Tailw - ad-hoc-news.de",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHZSbEJYbHRleTdkdUJIbGVhS1ZreHhyb2psTHlnX0V2NF9lX19taUZUTVJNYkRIY2syZldTY21hREI0TW9xNm1JaWhNZ1htbDZZNE00T2Q3Y1ZwOU1iT2JhSTFIM01zdmRZRXJlNm1RcWg1TEY3eF9iQ3pDcG8xcVhSUnFPRzFHcXk1aUowbkVwMEIwellNMDBWb3VkTWNfVXpVeUNVekhQR0JBVDFiTUdZQS0zVDhEY0ZBN2dDRFJuOG8tLTdR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.2999,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.98,
+          "published": "15:20 28-Mar"
+        },
+        {
+          "title": "RIL shares drop 4.6%; market valuation erodes by Rs 87,014 cr - BizzBuzz",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVhFNFRkX1FseXpOZG9MV0U2bGFTWHUxVGhQR0d1eDFJNHVMbUYwUUh3MXF0emk3aktlNUpnWmFBNGF3alVNaHo1LXRBSlhFamRFWTBCbUt3VVRUREZWTzZrMHVKbEtjZU1faElUU1c2eEZ5Z19Ka2dTRzVKZHFxMFZtZUkzZzIxZ0JLWV8zNzRJbHJOZy02enVlWUdRMXBH?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.6187,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.45,
+          "published": "02:42 28-Mar"
+        },
+        {
+          "title": "IPO Calendar: No fresh issues next week; Coal India subsidiary, 6 more companies set to debut - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYmNsVzdRSkRkaDVhVVAzZjhVZTdLV3pZLWJvaTNrT1VQSzhpb2NYSFE2ak02c1JQdW5WR2xQN0g5aUZrVEhBeGJtZF9jQWNHWHFKWTJjcXJCc2psTm81QmVkekNCUWdNVUNhSHJyTGYzUzdqRlh1ODlHZlFDXzF4ZEhTdElzVEFpb1NTdkVRM3VnejRUcl9MQVQ4TDBHb1ZYSlI1NnlxNUJMdGJyMnl5RDh0eXlrSmlxVVJBbG44MEs4SHhZR0tKWVZjWXpJM1l4eTVvUmUtUWZiazZtTkI1UTJXRFlGOVFNeUhGNWRWV1VPbW1TS3JRdU530gH6AUFVX3lxTE9iY2xXN1FKRGRoNWFVUDNmOFVlN0tXelktYm9pM2tPVVBLOGlvY1hIUTZqTTZzUlB1blZHbFA3SDlpRmtUSEF4Ym1kX2NBY0dYcUpZMmNxckJzamxObzVCZWR6Q0JRZ01VQ2FIcnJMZjNTN2pGWHU4OUdmUUNfMXhkSFN0SXNUQWlvU1N2RVEzdWd6NFRyX0xBVDhMMEdvVlhKUjU2eXE1Qkx0YnIyeXlEOHR5eWtKaXFVUkFsbjgwSzhIeFlHS0pZVmNZekkzWXh5NW9SZS1RZmJrNm1OQjVRMldEWUY5UU15SEY1ZFZXVU9tbVNLclF1Tnc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3879,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.61,
+          "published": "06:26 28-Mar"
+        },
+        {
+          "title": "Reliance Chemotex Industries Re-appoints Ram Niwas Sharma as Independent Director for Second Term - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTXR4eDhMbHIyVmtSblhLSVJzVHZBcVVCTWRVa1RDS2N5T01kQ1ZPR0s5bzJnRjBKRjEzTTZoNXRUdGVkN1o0dGJ1X1pTa3cyS2tLRGxJYWN5UzFpMmt5Z1U0b1VjV3VwUWE1UXlHN19vMkoyOFFlN3lidXJpMGpzMlFsZmhVZ1o2SVN0UENKNHVqc1RfenlIaWpPSkdSZURpOFNwWFczcXUwUzVmV3k0NHNqQUFFd0hwTjRYdWdFblpldHVyTE5WNUNKVDZQMWpJZ0tsbGhpTGpmMWpmRDdpRkRmQVh1eGJfSUE?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5093,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.17,
+          "published": "20:00 27-Mar"
+        },
+        {
+          "title": "KCP Limited Receives USD 6 Million Dividend from Vietnam Subsidiary for 2025 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNlZZS2NHclAwbm0xeTY0RlN0X3NFanlYMHMtU1lMcVNfU2N3aTBCVEtYVDQ2WEoxekJQUmk2b2pwQXZzVE5tekpfR0FrME5SVUlldXBNRHVFY2FGaldTRmFQUjlFZmxKZWFzOURqWDRfLUs4cWt3WkJWUTF5a3JMUXgtcFNiblI1dElJQVhUdERpWFhBRVJ6ODg4UkpnWkJ6b3JjMzdWNm02eE1RNUJXS2owanVQZlJDNkFLcDZpYTFYaGNCb0JzVzFwaUE4UQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.8,
+          "final_score": -0.3724,
+          "reason": "Rule-based: 1\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.2,
+          "published": "20:38 27-Mar"
+        },
+        {
+          "title": "Mukesh Ambani\u2019s mega IPO Reliance Jio is said to set bank fees in line with NSE - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZUs1RmZIbHdheHRRWGh3RWlPaHVlOVhFTnlHaHNVelNNN2dPa0FlZl90cVdRVEFjaEkzalFxMHJTTDV0dVdQWlI3UlVNTzIyQlZ1enl0VnZ4eV9OVXhJTkl6X3pwWWFjaWtWZnNJUWtUMUZXRXVwV1NlU1hJRFRlSVo0Sy1WdnF5cnU2ZlZGQzJpYk53eUIzeTh4cnZhUVY4dXFVWVBkMGpqVi1LUnc5T3lacVYyazdodVdjWXZLTkpiUVQwbU9KekkwQnhUVUp1OE5wSUxQSUg0U25qbHlRYmdIZUlOd1piQ1HSAeoBQVVfeXFMTmVLNUZmSGx3YXh0UVhod0VpT2h1ZTlYRU55R2hzVXpTTTdnT2tBZWZfdHFXUVRBY2hJM2pRcTByU0w1dHVXUFpSN1JVTU8yMkJWdXp5dFZ2eHlfTlV4SU5Jel96cFlhY2lrVmZzSVFrVDFGV0V1cFdTZVNYSURUZUlaNEstVnZxeXJ1NmZWRkMyaWJOd3lCM3k4eHJ2YVFWOHVxVVlQZDBqalYtS1J3OU95WnFWMms3aHVXY1l2S05KYlFUMG1PSnpJMEJ4VFVKdThOcElMUElINFNuamx5UWJnSGVJTndaYkNR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.6084,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 1 impact keywords",
+          "freshness": 0.09,
+          "published": "17:53 27-Mar"
+        }
+      ]
+    },
+    "TCS": {
+      "signal": "NEUTRAL",
+      "score": -0.2523,
+      "confidence": 0.37,
+      "news_count": 1,
+      "summary": "TCS shows a NEUTRAL signal (score: -0.25) based on 1 news items from Google News. Sentiment is broadly negative. Top headlines: Sensex climbs 300 pts, Nifty tops 25,250 as FPIs return to D-St; TCS caps gains .",
+      "price": {
+        "symbol": "TCS",
+        "current_price": 2389.8,
+        "previous_close": 2377.4,
+        "day_high": 2422.1,
+        "day_low": 2385.0,
+        "volume": 4976257,
+        "avg_volume": 3600087,
+        "market_cap": 8646505267200,
+        "pe_ratio": 18.115524,
+        "52w_high": 3710.0,
+        "52w_low": 2350.2,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "TCS",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-28T15:47:16.678188+00:00"
+      },
+      "top_news": [
+        {
+          "title": "Sensex climbs 300 pts, Nifty tops 25,250 as FPIs return to D-St; TCS caps gains - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNWU5zY29VX3VnNWc1SWxIVDdySGN1N1E2WGVjdFpuckxuTFhNSTgyR0lKS3Q4U0JTTEdlSEdIbVlmU18tTDZ2LThTMHZuRERrd2ZxV09SUWxBMF9YZWcxNXJBWUdydUkzQ2JkMnd6MnBLSGk4YnhKZHpEQk1MMkFXdmFnQlgyN0M2emRYZlZvVS1FdEt0cFRQSUJjTXc5V3Z6cnFtSkI5cExFUEhlNUx3QlRTdTVkTUVkLXFCZnBkYS0zN1NNdjl0Tjh6M096U0xJZnhjVVo2UzMydFpCRXpNLW5rZk9YX1dOVlBQM2dMeXptSTlfbHRmd2FjUklCaklDZG1XNVZQUmJVT1Y0REN0THE3WmhLdTZwOXZXWWtPLUZHbTE2Sm5mZ2U2azFUYzYtUEZnZ0dLaHFxcDdkc19pV1g2UDNzTFNXbmJLVGFNSVp1SXJjNVpfRHJoeG9UUQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.8,
+          "final_score": -0.2523,
+          "reason": "Rule-based: 1\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.48,
+          "published": "03:13 28-Mar"
+        }
+      ]
+    },
+    "INFY": {
+      "signal": "WATCH",
+      "score": -0.3994,
+      "confidence": 0.28,
+      "news_count": 2,
+      "summary": "INFY shows a WATCH signal (score: -0.40) based on 2 news items from Google News. Sentiment is broadly negative. Top headlines: JSW Steel, Coal India, Paytm, Sammaan Capital, Thermax among stocks in focus nex; Remedium Lifecare Share Price Today, Remedium Lifecare Stock Price Live NSE/BSE .",
+      "price": {
+        "symbol": "INFY",
+        "current_price": 1269.7,
+        "previous_close": 1279.1,
+        "day_high": 1294.8,
+        "day_low": 1263.2,
+        "volume": 13087754,
+        "avg_volume": 11221460,
+        "market_cap": 5137977311232,
+        "pe_ratio": 17.513103,
+        "52w_high": 1728.0,
+        "52w_low": 1215.1,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "INFY",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-28T15:47:14.870870+00:00"
+      },
+      "top_news": [
+        {
+          "title": "JSW Steel, Coal India, Paytm, Sammaan Capital, Thermax among stocks in focus next week; here\u2019s why - Business Today",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdHYtV1lOUHlETjZLNXN5RTM3bzRXSWRrN0hrYWdhMHA2UXVweG9zcEFoaHgwLURVYzA1WGNSWTI0Tk1JUDZjalBhRGlJd1BDUVlVWkFoQWFLTEZIVWZoYWRSc1dUV0oyaG83d2ZXaGczbnh6ZWU1NXk1RkxXQVdseDZkYXFFdTNKZ1AteC1EcTBhRHRzbm84YVYxSExaTkF6ZUJVemViOWM5VWhkbWdwQzcyU053SGhnNC1zcHVDMUkwWDRONmRtdzZYLWpOdENidjdaYkZISTRGWEdoeEpqLXNPelNwLWxrU0JyZGp4ZkpOZw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3879,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.83,
+          "published": "11:42 28-Mar"
+        },
+        {
+          "title": "Remedium Lifecare Share Price Today, Remedium Lifecare Stock Price Live NSE/BSE Updates - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0E0bjhxdV9ERjZaaEwtb0h5MGRRLWpna0p0MFc4ejdQRFVfelVqMzRGTDM4TXNvMENwbzQtMmxfWGdhT1oxVTFjY0lXYm1BajdsYkJ3dmVtN2VqZ0p4Uzg5NmpfRnB2WjJPNHVtaTZSOGd2R05PQnA5dFlscVppLU5sazVTNEJ0M2pn?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4124,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.73,
+          "published": "09:27 28-Mar"
+        }
+      ]
+    },
+    "HDFCBANK": {
+      "signal": "WATCH",
+      "score": -0.4554,
+      "confidence": 0.316,
+      "news_count": 10,
+      "summary": "HDFCBANK shows a WATCH signal (score: -0.46) based on 10 news items from Google News. Sentiment is broadly negative. Top headlines: FIIs sell Indian equities worth Rs 1.14 lakh crore in March; 2026 outflow balloo; Dalal Street Week Ahead: Avoid aggressive long positions; focus on capital prese; Charts signal more pain ahead for Nifty; select stocks still offer tactical oppo.",
+      "price": {
+        "symbol": "HDFCBANK",
+        "current_price": 756.2,
+        "previous_close": 782.3,
+        "day_high": 774.9,
+        "day_low": 754.55,
+        "volume": 65471707,
+        "avg_volume": 34341753,
+        "market_cap": 11640412045312,
+        "pe_ratio": 16.864407,
+        "52w_high": 1020.5,
+        "52w_low": 754.55,
+        "sector": "Financial Services",
+        "industry": "Banks - Regional"
+      },
+      "options": {
+        "symbol": "HDFCBANK",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-28T15:47:17.279996+00:00"
+      },
+      "top_news": [
+        {
+          "title": "FIIs sell Indian equities worth Rs 1.14 lakh crore in March; 2026 outflow balloons to Rs 1.27 lakh crore - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMEU2RmhtakdqZlpxQmdSdDdhbmt0c05vWFNvc21Xa1lwMF9HZTB4bm9kZUg3NWhlWmREcDZsOVEyQTRWX2FYdlBNWmJJSkp1d3RETjgxakpRc1NsQzFKSXQxTVp5ckltUGU4UjdiRXE0eUw2dXQwS1p4dEtNZXFSZV9OV1hvZEwzbUFQRVlrcllURUQwam9ER1g2Vm9RWWRwM1FzQ1BDM2gtVjdFUDBMd3hkYlBlNm5Mbkc0RlJydEgzbzJ3NGtmSGVhVmhPdzNEem9fYWJkeTNoeVBBZEJ5ZnAxWUVwUTFkMkZvMEtEbjV1cHItNzBFajZ0OGo5ZUlGd2ozUFNaYzUzenAwOGfSAY4CQVVfeXFMTzBFNkZobWpHamZacUJnUnQ3YW5rdHNOb1hTb3NtV2tZcDBfR2UweG5vZGVINzVoZVpkRHA2bDlRMkE0Vl9hWHZQTVpiSUpKdXd0RE44MWpKUXNTbEMxSkl0MU1aeXJJbVBlOFI3YkVxNHlMNnV0MEtaeHRLTWVxUmVfTldYb2RMM21BUEVZa3JZVEVEMGpvREdYNlZvUVlkcDNRc0NQQzNoLVY3RVAwTHd4ZGJQZTZuTG5HNEZScnRIM28ydzRrZkhlYVZoT3czRHpvX2FiZHkzaHlQQWRCeWZwMVlFcFExZDJGbzBLRG41dXByLTcwRWo2dDhqOWVJRndqM1BTWmM1M3pwMDhn?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.5216,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.83,
+          "published": "11:41 28-Mar"
+        },
+        {
+          "title": "Dalal Street Week Ahead: Avoid aggressive long positions; focus on capital preservation - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYThQSVRvZ1F4LUJtM3EwRjdfSzhkVDZMYm5WWk5kTzZyZTBtS0V5OEQ4ZU5Ua0dTWVk4NlRyZWRZOG9tQ05yWF9VMVlEcEJfMUdsMmJvOGIyQVhXZlpjWUQ4TXdZNFRvUVJiTllMZU5YRVBrZWNiM0JiNjJhMUlMMkZMNHN0b3o2cHlaV2FtY0xFV1NaWm02Tzh1YkppVjRsMkJUczRmbFBKRGJ4ZDB2LWtlN2w2QlVyMHdadU1ja1kzZ05JXzQxWXYtUFQwNDF3VTY1ZUYwZWFFWklNcGNQak42RHBfcy00eXU5dl9wbXE4VUdndmfSAfYBQVVfeXFMT2E4UElUb2dReC1CbTNxMEY3X0s4ZFQ2TGJuVlpOZE82cmUwbUtFeThEOGVOVGtHU1lZODZUcmVkWThvbUNOclhfVTFZRHBCXzFHbDJibzhiMkFYV2ZaY1lEOE13WTRUb1FSYk5ZTGVOWEVQa2VjYjNCYjYyYTFJTDJGTDRzdG96NnB5WldhbWNMRVdTWlptNk84dWJKaVY0bDJCVHM0ZmxQSkRieGQwdi1rZTdsNkJVcjB3WnVNY2tZM2dOSV80MVl2LVBUMDQxd1U2NWVGMGVhRVpJTXBjUGpONkRwX3MtNHl1OXZfcG1xOFVHZ3Zn?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4113,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.74,
+          "published": "09:34 28-Mar"
+        },
+        {
+          "title": "Charts signal more pain ahead for Nifty; select stocks still offer tactical opportunities: Nagaraj Shetti - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ2QzNnU3ZGRBWkFubW5XYjl3eDltNHlUT3Q0cGc3LUp5NFRQMUNQemFvU2hLMUlVNzk1M3lsNU9VRlpVd3h2Tm04QkxEUmVMWXVxQUNPSG5pMjAyVnFuUWhHZl85ZmxsS1RFbExBQVIybGpMaWl6NHVsZ3RqZWVHR2p1eURXekRsWEZuc29oajhIX1o1Q1FSLTBVZHhhTS1qRTJZTmRJQmZhSFZwcG82aHpPSzRBZ3NIMDZyLUFPYUFLN1FiWmVXb0VnUWpVam9aLTlLYU1HWG9EaU1SenBFcnJHN0h1RHljVFozaVE2NzBkaGFSUHBDLTNzNllPaG42dG93QkxyREZpX1RUb1HSAY4CQVVfeXFMTUNkMzZ1N2RkQVpBbm1uV2I5d3g5bTR5VE90NHBnNy1KeTRUUDFDUHphb1NoSzFJVTc5NTN5bDVPVUZaVXd4dk5tOEJMRFJlTFl1cUFDT0huaTIwMlZxblFoR2ZfOWZsbEtURWxMQUFSMmxqTGlpejR1bGd0amVlR0dqdXlEV3pEbFhGbnNvaGo4SF9aNUNRUi0wVWR4YU0takUyWU5kSUJmYUhWcHBvNmh6T0s0QWdzSDA2ci1BT2FBSzdRYlplV29FZ1FqVWpvWi05S2FNR1hvRGlNUnpwRXJyRzdIdUR5Y1RaM2lRNjcwZGhhUlBwQy0zczZZT2huNnRvd0JMckRGaV9UVG9R?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4246,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.69,
+          "published": "08:20 28-Mar"
+        },
+        {
+          "title": "Stock market open or closed tomorrow for Ram Navami 2026? NSE, BSE holiday on Thursday? Details - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOS01XZml3aFhsLUFjZFN2ZU1tU0MxeUN5WnZtN1lxeC1Ja2V2XzNKZklkRFN5ZXJQbGJJNTd1QjBEUnhINkkxY1RqRV91ajltRHVKd3RtV0NQRUstR2pFRWFZRG15dVR4MlByZEpmMkxzaXBKdWFIRVk4NlAwekhBZUhTUlJaSVBfZzdoN2FYalk4dndzRFVvNWR3VkNraUtGUHo4T3Nmb0dlMGlIWEV5UUFzc1EwVjRuNExkZlJ3WmtQTURoelQ5THJJN2ZtbTdsXzhoVjdPRlQxR3NQRll4RDZHS0ZzeWJ5YnI3b2lPUFo2NHdZRV9hYV9CbXBrbE1lUmtr?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4485,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.6,
+          "published": "06:07 28-Mar"
+        },
+        {
+          "title": "F&O Talk | Sudeep Shah on why cash market trade better versus derivatives, for now. Strategy on HEG, IDBI, - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNl9UWDNUay1ST0hLQ3FjU2NFWjU0OG9IaTh6dXo2dExoMENkVFRIdlZndmF0Vm5xVVBwLXJiX1VPSkNzdXg0NHY1RGRmWmUteEZKTGRGdWlmRGVfeTNBQkNvN1N0YUNqcjQtUVJXMm52ckVTbGtoN2FFWDJnTnExREFpUHhxbmFDekJTTUlyVWJEMThlbWRkdmdxak9nZURpSk9NN1BEZ1FFcE1qSGdva2VfSkJyVnVsQWNfVy14Z0F2S1FsSGhXWUVSR3RBdzkwSlU4azNaYnNJODkyTW16NFltV3dFSU5YSjBEcTlnd3c5U19ZUkJDS0hYUjQ1eVVqVGxXN1FQcV8wTHJLYW5TaGJBbXJHSElib0tz0gGbAkFVX3lxTE82X1RYM1RrLVJPSEtDcWNTY0VaNTQ4b0hpOHp1ejZ0TGgwQ2RUVEh2Vmd2YXRWbnFVUHAtcmJfVU9KQ3N1eDQ0djVEZGZaZS14RkpMZEZ1aWZEZV95M0FCQ283U3RhQ2pyNC1RUlcybnZyRVNsa2g3YUVYMmdOcTFEQWlQeHFuYUN6QlNNSXJVYkQxOGVtZGR2Z3FqT2dlRGlKT003UERnUUVwTWpIZ29rZV9KQnJWdWxBY19XLXhnQXZLUWxIaFdZRVJHdEF3OTBKVThrM1pic0k4OTJNbXo0WW1Xd0VJTlhKMERxOWd3dzlTX1lSQkNLSFhSNDV5VWpUbFc3UVBxXzBMckthblNoYkFtckdISWJvS3M?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3555,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.73,
+          "published": "09:26 28-Mar"
+        },
+        {
+          "title": "IPO Calendar: No fresh issues next week; Coal India subsidiary, 6 more companies set to debut - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYmNsVzdRSkRkaDVhVVAzZjhVZTdLV3pZLWJvaTNrT1VQSzhpb2NYSFE2ak02c1JQdW5WR2xQN0g5aUZrVEhBeGJtZF9jQWNHWHFKWTJjcXJCc2psTm81QmVkekNCUWdNVUNhSHJyTGYzUzdqRlh1ODlHZlFDXzF4ZEhTdElzVEFpb1NTdkVRM3VnejRUcl9MQVQ4TDBHb1ZYSlI1NnlxNUJMdGJyMnl5RDh0eXlrSmlxVVJBbG44MEs4SHhZR0tKWVZjWXpJM1l4eTVvUmUtUWZiazZtTkI1UTJXRFlGOVFNeUhGNWRWV1VPbW1TS3JRdU530gH6AUFVX3lxTE9iY2xXN1FKRGRoNWFVUDNmOFVlN0tXelktYm9pM2tPVVBLOGlvY1hIUTZqTTZzUlB1blZHbFA3SDlpRmtUSEF4Ym1kX2NBY0dYcUpZMmNxckJzamxObzVCZWR6Q0JRZ01VQ2FIcnJMZjNTN2pGWHU4OUdmUUNfMXhkSFN0SXNUQWlvU1N2RVEzdWd6NFRyX0xBVDhMMEdvVlhKUjU2eXE1Qkx0YnIyeXlEOHR5eWtKaXFVUkFsbjgwSzhIeFlHS0pZVmNZekkzWXh5NW9SZS1RZmJrNm1OQjVRMldEWUY5UU15SEY1ZFZXVU9tbVNLclF1Tnc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.388,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.61,
+          "published": "06:26 28-Mar"
+        },
+        {
+          "title": "Markets drown in Red Sea: Rupee bleeds, bears maul Street - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXhrVXJucE9TcDNNcEV1TG02WHE0M25HN0g0aDFZUnNzLVdNZTJhaTZMRUxCTDVaeUdCZV9sR0JzQTlmX2hON1VPZGd3eFVLTzVaR0Jkb1hQQXJCbUVENWhERU9wQ18yNWUxZjd3cFRCbGVSYUFCVGdDMjlmMGFlbDAtUVhvOFZ3T0N3ekVqYWlXNHhJM3VDQVM4eWtvWlJkQXpCbjRHenh2OWF5TWdyYmdENk1YZWVMT3hIMlpHNlNxWWwtY1NlR0tnbWxQUdIBzgFBVV95cUxNZXhrVXJucE9TcDNNcEV1TG02WHE0M25HN0g0aDFZUnNzLVdNZTJhaTZMRUxCTDVaeUdCZV9sR0JzQTlmX2hON1VPZGd3eFVLTzVaR0Jkb1hQQXJCbUVENWhERU9wQ18yNWUxZjd3cFRCbGVSYUFCVGdDMjlmMGFlbDAtUVhvOFZ3T0N3ekVqYWlXNHhJM3VDQVM4eWtvWlJkQXpCbjRHenh2OWF5TWdyYmdENk1YZWVMT3hIMlpHNlNxWWwtY1NlR0tnbWxQUQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.501,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.39,
+          "published": "01:17 28-Mar"
+        },
+        {
+          "title": "HDFC Bank takes biggest hit as market valuation plunges over Rs 56,000 crore in last week - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGxQcWZBQWtBZkxabWhfMHljVnNuZl9pdVBMVHptNk92dnJXclhVLXZLZUxNalgyVnMzSGN1aDg0dEt6bFB5VXRBM0dZNWNDUVhmVUJSa3B5WlA2Z0h2dGNpMmNYRGtXZjdoRWtVUTdpU2FackthRVd6TG9aLWZ2ZFhjYkJ2c2IydzJXMldOU3IwTGQ1TGd5TWk3SlBiQkhoX0RtZ2kwUzN2NE5SbV92OFBXQnpFVENuLTd1c2R0YTVVVEVkU2RJbW9HRzJuYUZJZFRWQXZLQXAtekZfZDZrWDJ6M0VnYnFZTDVGa0VTUE4zR1QtUFRQQW4zdl9fYk0?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.6371,
+          "reason": "Rule-based: 0\u2191 2\u2193 signals, 0 impact keywords",
+          "freshness": 0.3,
+          "published": "22:55 27-Mar"
+        },
+        {
+          "title": "Subros Limited Receives Enhanced Credit Ratings from ICRA, Total Bank Facilities Rise to Rs. 305 Crore - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSzVmY2NTR3VfMVo0SnhOeVRoT2lYcmV0T01tbWZ1OWlxeUN1WDVTU2gteW5FTEd2dUo5U25VeGtmaFlCcUxLRllHNWFLb3FRNU80S2h6dzk2OERmaEx5eTJPaDFJTDIxZE1XVGtIMnN1VFZjeFFxNzEyeXNqTkRULVh3R1Vvai01a1FqajhtdjlnLTlzOEYzaEJUYU5KQTlzUXpFWGUwUXIydnROMW94a29JN3VGRHB2U1I3OFlyMlZyOGMwOFcyQTZMRld2eUpaZWVmZ05xOTZwbEtGT1FjNGxoLTE4Q0xKQjIwZ0ln?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.6955,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.16,
+          "published": "19:37 27-Mar"
+        },
+        {
+          "title": "Eris Lifesciences Provides INR 75 Crore Corporate Guarantee for Subsidiary EBPL - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDBwMzZYRUU5SHhvLWlnbklrTlRSeVVlTlZUVEJ4UDcydEFDRjR0Y19lYVFHamstdVFfbEJiSHc0N2VrcDJRVUJBR09sck9BYnZJY1lPeDBnQmJBeW50ejdhLXFzLU1LUjY2NEJUSUo3QUFiWlI5OWZmNFdqUVVpX1RveWFiUTNjVTJ3aHVHU2xOcGtnSXBjckQyTmNzenNDSjNUcmduQ2plYUE2NDZ5dTc4WE9TYUdwMHlEaUlYMW4wZjlvemNSNTdTckI4N0lsVHc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5115,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.13,
+          "published": "19:02 27-Mar"
+        }
+      ]
+    }
+  },
+  "general_news": [
+    {
+      "title": "TVS Holdings Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1642653_28032026084106_WEB.xml",
+      "sentiment": 0.8,
+      "final_score": 0.3092,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.2,
+      "published": "20:41 28-Mar"
+    },
+    {
+      "title": "TVS Holdings Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/SUNCLAYLTD_28032026203625_SEINTIMATIONFORINVESTMENTINHOMECREDITSGD.pdf",
+      "sentiment": 0.8,
+      "final_score": 0.3083,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.2,
+      "published": "20:37 28-Mar"
+    },
+    {
+      "title": "Coal India Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/COALINDIA_28032026210731_signedloa.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0684,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.22,
+      "published": "21:07 28-Mar"
+    },
+    {
+      "title": "AVSL Industries Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/AVSL_28032026202820_LETTER_HEAD2.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0586,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.2,
+      "published": "20:28 28-Mar"
+    },
+    {
+      "title": "Themis Medicare Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/THEMISMED_28032026202426_BSENSETMLVotingScrutinizer280326.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0576,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.19,
+      "published": "20:24 28-Mar"
+    },
+    {
+      "title": "Railtel Corporation Of India Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/ANN_AWARD_BAGGING_1642646_28032026082414_WEB.xml",
+      "sentiment": 0.0,
+      "final_score": 0.0575,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.19,
+      "published": "20:24 28-Mar"
+    },
+    {
+      "title": "Prizor Viztech Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/PRIZOR_28032026193708_Letter.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0458,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.16,
+      "published": "19:37 28-Mar"
+    },
+    {
+      "title": "HFCL Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/AHMED_28032026193415_STX_HTL_Guarantee_28032026.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0452,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.16,
+      "published": "19:35 28-Mar"
+    },
+    {
+      "title": "SecUR Credentials Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/SECURCRED_28032026190517_Discl_Reg_74_5__Sept_24_-_dsc.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0394,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:11 28-Mar"
+    },
+    {
+      "title": "SecUR Credentials Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/SECURCRED_28032026191051_Discl_Reg_74_5__Sept_25_-_dsc.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0394,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:11 28-Mar"
+    },
+    {
+      "title": "SecUR Credentials Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/SECURCRED_28032026190936_Discl_Reg_74_5__Jun_25_-_dsc.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0394,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:11 28-Mar"
+    },
+    {
+      "title": "SecUR Credentials Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/SECURCRED_28032026190812_Discl_Reg_74_5__Mar_25_-_dsc.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0394,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:11 28-Mar"
+    },
+    {
+      "title": "SecUR Credentials Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/SECURCRED_28032026190647_Discl_Reg_74_5__Dec_24-dsc.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0394,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:11 28-Mar"
+    },
+    {
+      "title": "Gaudium IVF and Women Health Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/GAUDIUM_28032026190808_Trading_Window_Closure_Intimation_Signed.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0388,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:09 28-Mar"
+    },
+    {
+      "title": "Kalana Ispat Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/KALANA_28032026190858_Signed_Voting_results_egm.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0387,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:09 28-Mar"
+    },
+    {
+      "title": "Bonlon Industries Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/BONLON_28032026190620_INTIMATION_FOR_CLOSING_OF_TRADING_WINDOW-BONLON-31032026.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0381,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.14,
+      "published": "19:06 28-Mar"
+    },
+    {
+      "title": "Enviro Infra Engineers Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/ANN_AWARD_BAGGING_1642638_28032026065222_WEB.xml",
+      "sentiment": 0.0,
+      "final_score": 0.0345,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.13,
+      "published": "18:52 28-Mar"
+    },
+    {
+      "title": "Medplus Health Services Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/MEDPLUS_28032026171605_BM_Intimation.pdf",
+      "sentiment": 0.0,
+      "final_score": 0.0106,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.06,
+      "published": "17:16 28-Mar"
+    },
+    {
+      "title": "Pulse of the Street: Oil shock, rupee slump push markets into longest weekly losing streak in 7 months",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/pulse-of-the-street-oil-shock-rupee-slump-equity-markets-11774619358646.html",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.02,
+      "published": "21:51 27-Mar"
+    },
+    {
+      "title": "RBI outlines vision for digital payments, cross-border payments in focus",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/industry/banking/rbi-payments-vision-2028-roadmap-digital-transactions-future-india-11774625692683.html",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.05,
+      "published": "22:24 27-Mar"
+    },
+    {
+      "title": "Centre to borrow  \u20b98.2 trillion in FY27 first half; no impact of Iran war \u2014 yet",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/economy/india-centre-union-government-borrowings-fiscal-2027-unchanged-west-asia-iran-war-bonds-11774625681001.html",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.04,
+      "published": "22:09 27-Mar"
+    },
+    {
+      "title": "Are stock markets shut for Ram Navami today? Check NSE, BSE holiday list - MSN",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjNoM1BFM2N3UmgzTEdXalI3bkYwR01qSXktelBZUXRoRmFXN3pKajZBSWQtZC1QdEpPajJ2elJYVllIOXJuNWpQRUhOT3hqZkJVdHhNRkxVNkQyc0p2bGJpYkl2cXFUVDV6RWo1WUxVdVdZQ2RwY1pPc1NfS2FPUWtDYTRwOC1DZy1lN3JMSC1BZ2toQ3lRTTFLcHJnWGNuZVZHWklLRkRxNkRhOTVhUWR1MXplUkxjVUlVMDYwSQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.0,
+      "published": "15:50 27-Mar"
+    },
+    {
+      "title": "RBI's Bond Buys Aid Banks, Shifting Risk to Central Bank's Books - whalesbook.com",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTXVyem5razRWSnphUW1qQ3g1MWxiaUtudVlwNGlCR1p1OU1nc19uVmZ2N1d4OXp0N0JTd2ZPZmZxcHQ4dV8tVVFUa251MWZFazhPNVExYjAtRUYySnRNMVdQanhFLU9qS0N1SGNLNFVuRUY1ZjdUQmttOUVEUldEUWxYTUk0M1doazJYWFRmay1oYzVXTFNaamxXNkRxYXAxcmNuLTV6X0ctcE9uQWxvdFZtQkYwT2FKVHI0Z2VtM1lFOU5nQVVSaGJVTGRVWHFOVVZoRjdSd2c?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.02,
+      "published": "16:11 27-Mar"
+    },
+    {
+      "title": "Divine Power Energy Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/Divine_28032026211319_NSE_BM_Intimattion_DPEL_02042026__1_.pdf",
+      "sentiment": 0.0,
+      "final_score": -0.0091,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.23,
+      "published": "21:15 28-Mar"
+    },
+    {
+      "title": "Avenue Supermarts Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/DMART_28032026210126_ASLInitmationStoreOpening28032026.pdf",
+      "sentiment": 0.0,
+      "final_score": -0.0124,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.22,
+      "published": "21:01 28-Mar"
+    },
+    {
+      "title": "R R Kabel Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/RRKL1995_28032026205723_Intimation_Reg_30_IT_Search_Order_27_03_2026.pdf",
+      "sentiment": 0.0,
+      "final_score": -0.0131,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.22,
+      "published": "20:58 28-Mar"
+    },
+    {
+      "title": "Oberoi Realty Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1642655_28032026084620_WEB.xml",
+      "sentiment": 0.0,
+      "final_score": -0.0162,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.21,
+      "published": "20:46 28-Mar"
+    },
+    {
+      "title": "AVG Logistics Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/543910_28032026_PRIOR_INTIMATION_WebXMLFile_20260328_204053597.xml",
+      "sentiment": 0.0,
+      "final_score": -0.0176,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.2,
+      "published": "20:40 28-Mar"
+    },
+    {
+      "title": "AVG Logistics Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/PIBM_543910_2832026203951_PRIOR_INTIMATION_WebXMLFile_20260328_203954436.xml",
+      "sentiment": 0.0,
+      "final_score": -0.0178,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.2,
+      "published": "20:39 28-Mar"
+    },
+    {
+      "title": "Shera Energy Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_1642650_28032026083737_WEB.xml",
+      "sentiment": 0.0,
+      "final_score": -0.0184,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.2,
+      "published": "20:37 28-Mar"
+    }
+  ]
+}

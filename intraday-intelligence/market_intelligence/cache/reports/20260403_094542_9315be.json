@@ -1,0 +1,851 @@
+{
+  "generated_at": "2026-04-03 09:45 UTC",
+  "market_overview": {
+    "signal": "NEUTRAL",
+    "score": -0.2578,
+    "total_news_items": 160,
+    "nifty_pcr": 0,
+    "banknifty_pcr": 0,
+    "nifty_oc_sentiment": "BEARISH"
+  },
+  "watchlist_signals": {
+    "RELIANCE": {
+      "signal": "NEUTRAL",
+      "score": -0.0806,
+      "confidence": 0.05,
+      "news_count": 10,
+      "summary": "RELIANCE shows a NEUTRAL signal (score: -0.08) based on 10 news items from Google News. Sentiment is broadly negative. Top headlines: Punjab Carbonic Limited Files DRHP With SEBI, NSE and BSE - The Tribune; Sensex Today Trades Lower | Nifty Below 24,350 | Tata Steel & Adani Ports Top Lo; Indian stock markets closed today for Good Friday - News Arena India.",
+      "price": {
+        "symbol": "RELIANCE",
+        "current_price": 1350.5,
+        "previous_close": 1369.2,
+        "day_high": 1358.2,
+        "day_low": 1328.0,
+        "volume": 21276742,
+        "avg_volume": 15460999,
+        "market_cap": 18275603841024,
+        "pe_ratio": 21.977217,
+        "52w_high": 1611.8,
+        "52w_low": 1114.85,
+        "sector": "Energy",
+        "industry": "Oil & Gas Refining & Marketing"
+      },
+      "options": {
+        "symbol": "RELIANCE",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-04-03T09:42:57.038498+00:00"
+      },
+      "top_news": [
+        {
+          "title": "Punjab Carbonic Limited Files DRHP With SEBI, NSE and BSE - The Tribune",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnd6cHFVR1YtV1B0QURkMk1yUXRqWTRZMy1QWnFHNnVxMzRIUXlob2IzeFJLZXp6YnNUWDV0VkVNcGp2MjBocEFIRGo4RV90VU5ibkN3WnlMNkhzNEFDMEc4VTRPWlRYbURkMmhQS0NaTGlWdldmQ3hEVTBfUEs3UG1oLS1oOUp1bU5jb2VwMm9JWlFxV2gxZWtST1Eya0wtRlHSAaYBQVVfeXFMUHNWWllTUnZfR0k4Rml4R0RxUHRmc3FhbFhUTzVBSjNuMTVjWjlzZkk2V0pkNkdlR2kwU19SRTVvVzg1VElDZnRsUWE1X3R1dDFzbGNKOFRGVzBtTUtkLTJkSEc4T3pyUnlqVXdTVjVDdy04aGx3YTJscVFvVk5FT2ZDSXBsTnBkNWkyQTAtWGZRVlk1emREYzc5Y0R3ZUlzUlFXWVFrdw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.2968,
+          "reason": "Rule-based: 3 macro",
+          "freshness": 0.87,
+          "published": "06:40 03-Apr"
+        },
+        {
+          "title": "Sensex Today Trades Lower | Nifty Below 24,350 | Tata Steel & Adani Ports Top Losers - Equitymaster",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1Q3RDFpdkpabHRsTkRySm9rVTRtS19ocWlMM3FIeE9vc2NUNjZGaU9xUTV5ZTRodURXczdfenZrX0trTzhLb1JTN2dCMzhjZ1ZyRnpKMXpSNm5tdVF0YmpTYndpN0JTNHB5OWFtY05ucDBSVEdZWVIwZERLaklaNUxyWVRURWs1NVVnanNVVERPR1RteWg5WUxVOTNsaVZGWXFoNnVseFZma2JTUk9fUmtlZVlZRm13TFNwdlZOSk9vUW5iSXlsUmxKMjYzQ3F3Q25OVkpSUlA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5122,
+          "reason": "Rule-based: 2 macro",
+          "freshness": 0.23,
+          "published": "15:21 02-Apr"
+        },
+        {
+          "title": "Indian stock markets closed today for Good Friday - News Arena India",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYmRxaVM0Q3pObE9EdjNGVDhJcnRnSzhnUjItQjBhZjJMUDdUZnU0b0pkZjFXSnBuWERHcjVtRnF6LUxNcXh1TzVZektGTWF1cC1SMFVLM2Nfd0Jiajl6aDdrc2g4cXZXYTR2ZFRzWk5vQ2kyYkNEMEljTE56OXdFVEFSanY2UkZ0QXF5djJ1Zk9SZEkz?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.8,
+          "published": "05:03 03-Apr"
+        },
+        {
+          "title": "Godha Cabcon & Insul Share Price Today, Godha Cabcon & Insul Stock Price Live NSE/BSE Updates - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzYxUFFFNVBSMUE3M2xWUDJFOWVzd2F5dm10aExoMks2OXB3c2FVOFR2VW1KSWFqc1dCNEVGcGtZaWxteXlpRkxGMXhmWEZDelZIWmptbThNcHctdU5EUXNTeHVKc1YtaGlUdm1RWGxBanA1d3dnd2VkM1QxWWI1SHZjSXVzQUE2NHNj?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.94,
+          "published": "08:24 03-Apr"
+        },
+        {
+          "title": "Stock market holiday: Are BSE, NSE closed today for Good Friday 2026? - Mint",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeGt0Z3AyMGplU21UWDh4aDZVSnJtejl4WldiNzRGX2hTRlA0VWE1b2hNOFhzX2JiS1Fzd0RPTUxCeXd5Wkg1VXRWZHFtXzBoT3F0Ykt6UlBsaUQ3NVBBVE4zUGZEbm5tSlZwdnFkTmJ2RENQT1Z5cUVIUW9qYXZSLXQ4VjJ5MHZpYU5NSnFQRE9CbW1Ha1J1WVBTZklER0tDQTA4N25FRUIxdlhaZWhhUGF6YWx3ZkNHQmJoMVV1MmEwRFlCWUxKQzNjOFFGbkZPbkHSAdcBQVVfeXFMT3VNcHM0SXhfUHFCd3Q4MlpCMVpBQUpCMDBtb3ZtMDM2NkZwVzJEQWRNQWNQQmEtTUFkR1p3ekx3dlZzOFR0UWxVeFFzOC04NEprTTNJQmxydWhoU0VvVm8yeEtMYkJoa0pNZncwVndNZWZHejh4V2NKT3k2YVV6Vk5oNTRiVXYxRXd0NlJuYWVFNnlXMEpoWWNiQVlQTklFamFXbW9vM3FKdnJFRVJlUnNqOWQ5WUo5Y1hCbHZQTEVJd2ZuNEUyOWxRMFRJTHpFcUNjcmhDNm8?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.64,
+          "published": "01:10 03-Apr"
+        },
+        {
+          "title": "Sanofi India Limited Announces 70th Annual General Meeting Scheduled for April 29, 2026 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZnlLdHV2VXN0cTEyalE5ajNMLTVvY2Vla2lieTRhNGpRUjZFejBaaW1xYWtvbmN3NmQwd1pHaXBxaWVFT25SQ05TTTNYUlg2NVVHRW9ITlptcEdQdUxFUG1GMW5NYU8yUjN4amFzMXAxeFI3dXE1bjN0R2ZkTWphSWR4cTh3TFRKY1l6STEzWTRSMnpNNnV5UEpjUDNfZE42UUs3N2hod2ZSQkRxaHg0dURHNEFJRm9ONnAwU1RIV2g3LWNPNmdBN2NxQTBKZEZWNTljc0k2bUxHVjA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.34,
+          "published": "17:57 02-Apr"
+        },
+        {
+          "title": "Good Friday Holiday 2026: Is Indian Stock Market (NSE, BSE) Open or Closed? Details Below - APAC Media",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3FRR25TRDVKbGRvMElCNUNqelU4ZUJIQ2h1RDZJbTFOckJyTTJUellSc3c5RDJOLVRPOUQ0a2dtNEVock0wZ25SRG44dUw1T0Rza3RweF8waE9RYkRZaUIyZk5oV05RR09vbTRlQ3NaaFMyVmZpYWlZRUdfX09YNngxemVDZ1pYQk9vUlB2dTRyQl9OYUIzUC1wZ0RxZ1VKem5PUUcyZGpQSkhRNVJMYVdpempCbkp1TFBYYkRn0gHDAUFVX3lxTE1waHcxeTJ3QzYzdEdOcHV3TzVaTHZlbnN0eEJuWnF5UkhmZDNFSUozbTR4ZE14TEhXdl9FLWNkMHo3Z3doenRyZXpKVEllWktDUVdIMjlWNlkyMFVLelFpREJZMUI1Tkh5MXhHbzYtSWNyX2VjYngwbUJSOElsbmZkblVaY25QZDZDM3htaV9kWm9sRXZHcjJGZ3p1VTJBMlN4NUxMT3phUGFhT0lOX2ItTXlsQUZLOEt5b29tN1BNay1SOA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.12,
+          "published": "12:37 02-Apr"
+        },
+        {
+          "title": "Stock market holiday today for Good Friday 2026: Are NSE, BSE and MCX open or closed on April 3? Check now - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTEl4RHVXdVp1OTB6cHctU3EtRUR5OVhOZE1QQU9SWHE2cHUxRzZBcTNWZHlvZjV4Wk02UFNNS2ptSWlqOHZyN3VCWm9Qd0VLVHd3Yk4zNnVxMmNUZWdoSzg4NFNKdXQ5Z05OUkczVjFTTFFlcm0xZ2hsTG14djQ5Vnc1c2xhSlByMlJuRzU1Vnp5QjVpb25mdkxXRVh4WmpDaGxTM3ltd1hORFRCOXZJZENnOHJmSGtRUEhuVzdjUEVNUVRySXBVTndMRlBnN01nNkNnNzJCekVJY0M4SUNuNUZ0WEJMSDdlYm9MY2NBY2xMN05ZOWMwaTFVcWRfREhQVlNQMmdfSlPSAY4CQVVfeXFMT1hYZjZZLVBzN29Lb1NLNGpGREJFNGk2VnRNa0Jnc0xMSV9ucXIzdUo2WVo3dzJLQ2dMQzhiTllFdTNCbVl0T050TW9LaVE3S0I3dFRWZmIxNi1vRjBDYXA5NnFUeTJQQXR0RnRqcElfaWdSMEdKNExHSEJrWGdIYVl2LWt1SnFZTVJfTVBkSGlXSzNtZUdUNm4tX182Y1lzekczbzBhc1hvWHZ3cXFxQ0J2c3RzNWh4NEswLTZNYk1HbEotS1FCck4tY0djQWVmNGFKRGFBc1Q5Y2ZQUWFMNVg2ZlBaZEhuWVltRWxqRlV0bXFDT04wTVUyVGFZb2hkWXhQZzQzMDE3dFRiS3pR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.71,
+          "published": "02:52 03-Apr"
+        },
+        {
+          "title": "Stock markets bounce back after falling in early trade - Deccan Herald",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjlPbEZBbVJxcXd6cFYwNVFJaDJVVjhrX3MtbnZLbkI1bnZ0R2c4OEVuYXNJYmhGOVdQZnowb29SRkZpekRkRzlPLTdrQXctWnpnaVFaU2xtbE1Xd0tTdWFHci15cnhzYTlfRjhFWHVnZWZsUTJoWFZGUjRtZnBnVXpCWkx0QVY4MHRKdXdsM3FQRGNjWVE2dEppNHJmQzF5NEVkLWNGSHZHWXBrdV9adEJDd1R4T3dBc19hc1dqLVFGUQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.01,
+          "published": "09:54 02-Apr"
+        },
+        {
+          "title": "Sensex rebounds 1,800 points from day's low\u2014 Key highlights from Indian stock market today - Mint",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUliOV92WkVhM21nRGdIQ0NxM3lHUmlHSjB5V3JPQllTSk56djNRQktJQVpVNHloTFJqdjdTTVItRmJFWnZqSmd3LU9QTTE2MTZxR0JVV01IVTF1WnNlMUp0eWloMDA3cURJRWtMM3N1RXNpbm1qSk5BOE5jRTFKTWJ4QlpWTEJ1UVpRRFNEU0JOUjB4c2MySG5mclU5UnF6Tm9TLVFPb2hkUnpRbExDNm9sMXUteGtGUE5FbnM1SU5oS1V3aWEtTG9WMHlIVURKNEdrUTNhUE9hZzVEamNSSy1BLWVmODdCZEQzQXgxQdIB9AFBVV95cUxNejlGRy1USW01Q1h6Y3BYUkNEYm5fTDlJc3hfRzJjNnY4SmZ1cW1YOVJjcTZOeXRxU1pWN1FVN0FFYXdnb1lkcEt6c2hXZUp5Tkl3cXdSSkZJbkg4cENVUE5wVUllOHg0VGRZOG9pN0dyTXFPbkdIV0V2NUdieC1YUTY0eHVtUjBDTWVWY0c0M0VqZFVfZXF2cUpodFhGeDZPb3ZZWnVnbkFBZVN3T0Ria3VBT241QklIM0JaYWNqVXpMWjBaQkkwZVUxYjJVblFXNWYtT3pDT1diWHpSaXJlcDBKNEw5Y1h5Tlp0R29DcDk1U2oy?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.02,
+          "published": "10:11 02-Apr"
+        }
+      ]
+    },
+    "TCS": {
+      "signal": "NEUTRAL",
+      "score": -0.0678,
+      "confidence": 0.06,
+      "news_count": 10,
+      "summary": "TCS shows a NEUTRAL signal (score: -0.07) based on 10 news items from Google News. Sentiment is broadly negative. Top headlines: TCS, Infosys, HCL Tech, Mphasis, Cyient, LTTS, Wipro: Q4 previews & targets for ; Sensex rises 185 pts on value buying, rupee rebound - MSN; MSEI Market Makers Go Live: \u20b930 Cr Day 1 Turnover - UnlistedZone.",
+      "price": {
+        "symbol": "TCS",
+        "current_price": 2450.7,
+        "previous_close": 2408.2,
+        "day_high": 2469.9,
+        "day_low": 2375.7,
+        "volume": 5377353,
+        "avg_volume": 3953179,
+        "market_cap": 8866846736384,
+        "pe_ratio": 18.58703,
+        "52w_high": 3630.5,
+        "52w_low": 2346.2,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "TCS",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-04-03T09:42:56.279290+00:00"
+      },
+      "top_news": [
+        {
+          "title": "TCS, Infosys, HCL Tech, Mphasis, Cyient, LTTS, Wipro: Q4 previews & targets for IT stocks - businesstoday.in",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSzJwNEhDdjRnazVMSGF0ajBrQ3hsT080YU02X0ktVGhTXzh4TDVMVC1jb1RIUWZTSWdDTXhjT3ppQ20wOWNpeTFXd1QxUWxnSmtVaDJ6YUtSUy1laGdrMDROR09vaWd1R3hES1VXU29QOHRFS2xZQ2w5RWZYeXJiTy1za0xGWTFNUmZoTUpMWFExX0lrU3NzSUtaRFNoMmVvV2FnUWc0clF0OXd0WU5YSVRjX2NTSnl1UXRpeVhFdkJOdnZ3X3dIUFpsSUhBSEQwemRtREFxOUlKRUlTMUNoMGs4VnEtMWcyTERjdFZhZXVfbWRzTm93OEJDbw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3638,
+          "reason": "Rule-based: no signals",
+          "freshness": 0.81,
+          "published": "05:14 03-Apr"
+        },
+        {
+          "title": "Sensex rises 185 pts on value buying, rupee rebound - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHJFRVpoTURreWF0RXlPNHJyUjhHM2dvdFBabVVnR3A4cHg0cXhuMGdpaHRjaHF4RFNFMmhvdnY3R0I3alVCOGtFbDZUNDhaTXdXclQ4QXdqbW9IUFpXVTc5V1ZNMWV3bTA2TWJYTEdFaXIyTXJxX2hrN285ejhmb3B0OHdiWFpickdqSURSWlVfR1hjWVo2LUV4bzU1Qi1waDE0TQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.85,
+          "final_score": -0.1801,
+          "reason": "Rule-based: 1\u2191 0\u2193, 2 macro",
+          "freshness": 0.71,
+          "published": "02:41 03-Apr"
+        },
+        {
+          "title": "MSEI Market Makers Go Live: \u20b930 Cr Day 1 Turnover - UnlistedZone",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBINzJXUFVJZEtQY085TUNlekJmWmN5WGVxaVpzQjdzYU1VMTJHOFc3aFpJdnhOcXlnRGVqZExYVFFjRE9CYkVEeVRudHVua040bEJ6MktxODBtcWpYRm1aTjFaZVNrdXpsWnVRYWxrelBhQTlLa19uWEhhdkY?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.87,
+          "published": "06:42 03-Apr"
+        },
+        {
+          "title": "Stock market holiday today: BSE, NSE to remain shut on account of Good Friday - Moneycontrol.com",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcVBPdXZxNmdYVGdEbUR3QzFEQVlJU2wtdGR3Q0tPcWdnZElHWUJfR0xvR2YwZGFDTFdDODVYek54RHBzeUJBbHpfaFR6M3Zxd0VOVHFoRHFWdldIVnNTcjRuM0dXc19fMUM5OWhXM0wzU1NYT2hGVzFlS1BqQ3dKM2F5d3BoWWNiRzd3Tm55M094TXJqLU5YdnE0NTdiUkNQUjBkQjhQS2wwTzFHTzExQ3A4Z0ZOV2N6RDhMSGtHRndYZG9JWlFDMjk0aUQ5MHVyVmhqWjByONIB3AFBVV95cUxQZ3RFWUgtYURuY1VpRU5KLXhSb19EdEJoQWJPdldtV1A1OFRjMmlpQ3NDUVFvTkxLbXFucjlmZDk1blBkZlRXamtuRU9wREZ6N09fNVBzdjg2WmpKSHRicGJUNVdLNHpETmY4LUtiYTRFck5Td1RHWWtxNGhBLTdyVzJPb2ZyRzExQTlCX3VkNkVxcllObEdoQ3k3LVJMcFBvSE5ZZzBkWTRZMURlN1VGTXFBVG1mTTRXUmxSRHRRWE1SWUc1bldYTzFkbTVEOTk2WTFDeXBONGJfaUhz?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.59,
+          "published": "00:00 03-Apr"
+        },
+        {
+          "title": "Godha Cabcon & Insul Share Price Today, Godha Cabcon & Insul Stock Price Live NSE/BSE Updates - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzYxUFFFNVBSMUE3M2xWUDJFOWVzd2F5dm10aExoMks2OXB3c2FVOFR2VW1KSWFqc1dCNEVGcGtZaWxteXlpRkxGMXhmWEZDelZIWmptbThNcHctdU5EUXNTeHVKc1YtaGlUdm1RWGxBanA1d3dnd2VkM1QxWWI1SHZjSXVzQUE2NHNj?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.94,
+          "published": "08:24 03-Apr"
+        },
+        {
+          "title": "3-day trading break: Why are NSE, BSE shut today and what it means for traders - financialexpress.com",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0VFeHVoV3JTT2pPUHQweVpLQS1xSlNtcE4tX0dqeXJFRzVFSlI5dEVGeWgtSHl1al9laGFENjhsYjM5OXZvejFNRWVMM0ZneThpeF81cm5mTld1bDB4NlM4ZE8yS3pmZUF2M0VYWU5ZcEx0Wmt6dmhJckVpelZrRG9DSHh2TzhlMnY5TUZIS1BsZ3c0LVNaUlJLQmt0ZUtCeC1rYjl3aENJN1BMRTVaX05DaHRMRVZKY2UzYlZBTDVKdTDSAcoBQVVfeXFMTWxOczRHOFYwTGZ1MUJ6LWJqbzIyRmVPSE12Y0hLN0xfS0JHckMyX1FjOWJGY3pSRHVNbDlRNHdVQjNwcWdUbDljMnN4YkhENC1mRy1RSFBaM0NqQVNELXpHVkZoRW5EWXVYN3VzOUFWb0R0VWRIeTI4ajFodkpBSzFRbVFvaHFoUTNHNTRVRkpTNklVTlA4Q2NwRnZqQ0E4YWdmNWkwTVk1aWdlOFhCMGphb01QdGZTWVctRUdiVk5VZGtCbVRoV3R6QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.59,
+          "published": "00:00 03-Apr"
+        },
+        {
+          "title": "Stock market holiday: Are BSE, NSE closed today for Good Friday 2026? - Mint",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeGt0Z3AyMGplU21UWDh4aDZVSnJtejl4WldiNzRGX2hTRlA0VWE1b2hNOFhzX2JiS1Fzd0RPTUxCeXd5Wkg1VXRWZHFtXzBoT3F0Ykt6UlBsaUQ3NVBBVE4zUGZEbm5tSlZwdnFkTmJ2RENQT1Z5cUVIUW9qYXZSLXQ4VjJ5MHZpYU5NSnFQRE9CbW1Ha1J1WVBTZklER0tDQTA4N25FRUIxdlhaZWhhUGF6YWx3ZkNHQmJoMVV1MmEwRFlCWUxKQzNjOFFGbkZPbkHSAdcBQVVfeXFMT3VNcHM0SXhfUHFCd3Q4MlpCMVpBQUpCMDBtb3ZtMDM2NkZwVzJEQWRNQWNQQmEtTUFkR1p3ekx3dlZzOFR0UWxVeFFzOC04NEprTTNJQmxydWhoU0VvVm8yeEtMYkJoa0pNZncwVndNZWZHejh4V2NKT3k2YVV6Vk5oNTRiVXYxRXd0NlJuYWVFNnlXMEpoWWNiQVlQTklFamFXbW9vM3FKdnJFRVJlUnNqOWQ5WUo5Y1hCbHZQTEVJd2ZuNEUyOWxRMFRJTHpFcUNjcmhDNm8?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.64,
+          "published": "01:10 03-Apr"
+        },
+        {
+          "title": "IT, Rupee Rally Masks Indian Market Weakness - Whalesbook",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVEtQm5oZ3JWTy1hMnhNNHRVMUVQRFFJWFRPa1BvUkxlMlk1THhVaXF6SlJHcUlRa3lOTHZDMFp5RWVfd0FfVzB5S0lWUWJ4VkFWR0wybW1WTWNpQkxHV3FLOU16U3pQVW5kWDhoRzNjTjRNcVBBVEZ5Z3VoME12VWdVUV9oWVk5cmlCZlFxeUp3aDQwb05DdWxGdHo5bjZEVEhDTXU2dXlEaUNPMVN0dzRMV0Uwd1k?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.67,
+          "published": "01:53 03-Apr"
+        },
+        {
+          "title": "Taking Stock: Market recovers on stronger rupee; Nifty ends above 22,700 amid volatility - TradingView",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNXzAtSEc3NTBGOUpQWjFyR1NBdlJvNEtMLVdrbUhiam1rT0I5ZFltWmpQaFk0VnZBLUdCbFdtcWpUenRKTEExV1VUS0hrYXhCQTU2SVFQdUpkbVBLcmxla3J6Q0VKLUZIUEFxTVJ6ZGF6VERqVVM5ZUdqWXRGY1ZkZ0NYNFRSMU55LUhpM0g5aWF2NU1TaElrbnRHeDQxMGw3OVM4a18wY2psRGVkemNFUzF6WlNpazhMNS1mMWZ3UERHMDZ5bHRYLThLTWRlcDRiUUVSbUdYX0VNdEkwUWJacUxwVQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.05,
+          "published": "11:03 02-Apr"
+        },
+        {
+          "title": "Sanofi India Limited Announces 70th Annual General Meeting Scheduled for April 29, 2026 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZnlLdHV2VXN0cTEyalE5ajNMLTVvY2Vla2lieTRhNGpRUjZFejBaaW1xYWtvbmN3NmQwd1pHaXBxaWVFT25SQ05TTTNYUlg2NVVHRW9ITlptcEdQdUxFUG1GMW5NYU8yUjN4amFzMXAxeFI3dXE1bjN0R2ZkTWphSWR4cTh3TFRKY1l6STEzWTRSMnpNNnV5UEpjUDNfZE42UUs3N2hod2ZSQkRxaHg0dURHNEFJRm9ONnAwU1RIV2g3LWNPNmdBN2NxQTBKZEZWNTljc0k2bUxHVjA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.34,
+          "published": "17:57 02-Apr"
+        }
+      ]
+    },
+    "INFY": {
+      "signal": "NEUTRAL",
+      "score": -0.0974,
+      "confidence": 0.05,
+      "news_count": 10,
+      "summary": "INFY shows a NEUTRAL signal (score: -0.10) based on 10 news items from Google News. Sentiment is broadly negative. Top headlines: TCS, Infosys, HCL Tech, Mphasis, Cyient, LTTS, Wipro: Q4 previews & targets for ; Sensex Today Trades Lower | Nifty Below 24,350 | Tata Steel & Adani Ports Top Lo; MSEI Market Makers Go Live: \u20b930 Cr Day 1 Turnover - UnlistedZone.",
+      "price": {
+        "symbol": "INFY",
+        "current_price": 1300.8,
+        "previous_close": 1275.7,
+        "day_high": 1305.4,
+        "day_low": 1259.8,
+        "volume": 12869828,
+        "avg_volume": 12098323,
+        "market_cap": 5263826878464,
+        "pe_ratio": 17.89025,
+        "52w_high": 1728.0,
+        "52w_low": 1215.1,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "INFY",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-04-03T09:42:56.640998+00:00"
+      },
+      "top_news": [
+        {
+          "title": "TCS, Infosys, HCL Tech, Mphasis, Cyient, LTTS, Wipro: Q4 previews & targets for IT stocks - businesstoday.in",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSzJwNEhDdjRnazVMSGF0ajBrQ3hsT080YU02X0ktVGhTXzh4TDVMVC1jb1RIUWZTSWdDTXhjT3ppQ20wOWNpeTFXd1QxUWxnSmtVaDJ6YUtSUy1laGdrMDROR09vaWd1R3hES1VXU29QOHRFS2xZQ2w5RWZYeXJiTy1za0xGWTFNUmZoTUpMWFExX0lrU3NzSUtaRFNoMmVvV2FnUWc0clF0OXd0WU5YSVRjX2NTSnl1UXRpeVhFdkJOdnZ3X3dIUFpsSUhBSEQwemRtREFxOUlKRUlTMUNoMGs4VnEtMWcyTERjdFZhZXVfbWRzTm93OEJDbw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4607,
+          "reason": "Rule-based: no signals",
+          "freshness": 0.81,
+          "published": "05:14 03-Apr"
+        },
+        {
+          "title": "Sensex Today Trades Lower | Nifty Below 24,350 | Tata Steel & Adani Ports Top Losers - Equitymaster",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1Q3RDFpdkpabHRsTkRySm9rVTRtS19ocWlMM3FIeE9vc2NUNjZGaU9xUTV5ZTRodURXczdfenZrX0trTzhLb1JTN2dCMzhjZ1ZyRnpKMXpSNm5tdVF0YmpTYndpN0JTNHB5OWFtY05ucDBSVEdZWVIwZERLaklaNUxyWVRURWs1NVVnanNVVERPR1RteWg5WUxVOTNsaVZGWXFoNnVseFZma2JTUk9fUmtlZVlZRm13TFNwdlZOSk9vUW5iSXlsUmxKMjYzQ3F3Q25OVkpSUlA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5123,
+          "reason": "Rule-based: 2 macro",
+          "freshness": 0.23,
+          "published": "15:21 02-Apr"
+        },
+        {
+          "title": "MSEI Market Makers Go Live: \u20b930 Cr Day 1 Turnover - UnlistedZone",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBINzJXUFVJZEtQY085TUNlekJmWmN5WGVxaVpzQjdzYU1VMTJHOFc3aFpJdnhOcXlnRGVqZExYVFFjRE9CYkVEeVRudHVua040bEJ6MktxODBtcWpYRm1aTjFaZVNrdXpsWnVRYWxrelBhQTlLa19uWEhhdkY?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.87,
+          "published": "06:42 03-Apr"
+        },
+        {
+          "title": "Stock market holiday today for Good Friday 2026: Are NSE, BSE and MCX open or closed on April 3? Check now - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTEl4RHVXdVp1OTB6cHctU3EtRUR5OVhOZE1QQU9SWHE2cHUxRzZBcTNWZHlvZjV4Wk02UFNNS2ptSWlqOHZyN3VCWm9Qd0VLVHd3Yk4zNnVxMmNUZWdoSzg4NFNKdXQ5Z05OUkczVjFTTFFlcm0xZ2hsTG14djQ5Vnc1c2xhSlByMlJuRzU1Vnp5QjVpb25mdkxXRVh4WmpDaGxTM3ltd1hORFRCOXZJZENnOHJmSGtRUEhuVzdjUEVNUVRySXBVTndMRlBnN01nNkNnNzJCekVJY0M4SUNuNUZ0WEJMSDdlYm9MY2NBY2xMN05ZOWMwaTFVcWRfREhQVlNQMmdfSlPSAY4CQVVfeXFMT1hYZjZZLVBzN29Lb1NLNGpGREJFNGk2VnRNa0Jnc0xMSV9ucXIzdUo2WVo3dzJLQ2dMQzhiTllFdTNCbVl0T050TW9LaVE3S0I3dFRWZmIxNi1vRjBDYXA5NnFUeTJQQXR0RnRqcElfaWdSMEdKNExHSEJrWGdIYVl2LWt1SnFZTVJfTVBkSGlXSzNtZUdUNm4tX182Y1lzekczbzBhc1hvWHZ3cXFxQ0J2c3RzNWh4NEswLTZNYk1HbEotS1FCck4tY0djQWVmNGFKRGFBc1Q5Y2ZQUWFMNVg2ZlBaZEhuWVltRWxqRlV0bXFDT04wTVUyVGFZb2hkWXhQZzQzMDE3dFRiS3pR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.71,
+          "published": "02:52 03-Apr"
+        },
+        {
+          "title": "3-day trading break: Why are NSE, BSE shut today and what it means for traders - financialexpress.com",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0VFeHVoV3JTT2pPUHQweVpLQS1xSlNtcE4tX0dqeXJFRzVFSlI5dEVGeWgtSHl1al9laGFENjhsYjM5OXZvejFNRWVMM0ZneThpeF81cm5mTld1bDB4NlM4ZE8yS3pmZUF2M0VYWU5ZcEx0Wmt6dmhJckVpelZrRG9DSHh2TzhlMnY5TUZIS1BsZ3c0LVNaUlJLQmt0ZUtCeC1rYjl3aENJN1BMRTVaX05DaHRMRVZKY2UzYlZBTDVKdTDSAcoBQVVfeXFMTWxOczRHOFYwTGZ1MUJ6LWJqbzIyRmVPSE12Y0hLN0xfS0JHckMyX1FjOWJGY3pSRHVNbDlRNHdVQjNwcWdUbDljMnN4YkhENC1mRy1RSFBaM0NqQVNELXpHVkZoRW5EWXVYN3VzOUFWb0R0VWRIeTI4ajFodkpBSzFRbVFvaHFoUTNHNTRVRkpTNklVTlA4Q2NwRnZqQ0E4YWdmNWkwTVk1aWdlOFhCMGphb01QdGZTWVctRUdiVk5VZGtCbVRoV3R6QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.59,
+          "published": "00:00 03-Apr"
+        },
+        {
+          "title": "Stock market holiday: Are BSE, NSE closed today for Good Friday 2026? - Mint",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeGt0Z3AyMGplU21UWDh4aDZVSnJtejl4WldiNzRGX2hTRlA0VWE1b2hNOFhzX2JiS1Fzd0RPTUxCeXd5Wkg1VXRWZHFtXzBoT3F0Ykt6UlBsaUQ3NVBBVE4zUGZEbm5tSlZwdnFkTmJ2RENQT1Z5cUVIUW9qYXZSLXQ4VjJ5MHZpYU5NSnFQRE9CbW1Ha1J1WVBTZklER0tDQTA4N25FRUIxdlhaZWhhUGF6YWx3ZkNHQmJoMVV1MmEwRFlCWUxKQzNjOFFGbkZPbkHSAdcBQVVfeXFMT3VNcHM0SXhfUHFCd3Q4MlpCMVpBQUpCMDBtb3ZtMDM2NkZwVzJEQWRNQWNQQmEtTUFkR1p3ekx3dlZzOFR0UWxVeFFzOC04NEprTTNJQmxydWhoU0VvVm8yeEtMYkJoa0pNZncwVndNZWZHejh4V2NKT3k2YVV6Vk5oNTRiVXYxRXd0NlJuYWVFNnlXMEpoWWNiQVlQTklFamFXbW9vM3FKdnJFRVJlUnNqOWQ5WUo5Y1hCbHZQTEVJd2ZuNEUyOWxRMFRJTHpFcUNjcmhDNm8?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.64,
+          "published": "01:10 03-Apr"
+        },
+        {
+          "title": "Top gainers and losers, April 2: HCL Tech jumps 3%, Asian Paints, Eicher Motors down 2%; check list - Upstox",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd0p5bWJEc3JxaHhmTklkTjJWU01rU1dqb25VZk56bTdfSU1JWlBBSDZqdXVIWl9lczFJc3lNVVB5LWJaVXptbzltOFUxa0pWR3c5NnlGVjRiQTVZMVNFdF9DRlJ6VjNwZjEzQWZ1NU9zWThNVzBJU05waFIxd1BaNWtpeVZ5ZF9HY0Z1c1BJLUtjbi1RcHN4Mjlkb3gzcjBXUmVGOTZ2MkJ4VHp5VFNRXzJ4Skd5bUIxY0JTNWVucHpJMlg1aWRsYjdXX21kUjNocEdxSE1mVUFNUHhPa01GNnhxeWJxUQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.06,
+          "published": "11:06 02-Apr"
+        },
+        {
+          "title": "Good Friday holiday: Will NSE and BSE be open or closed on April 3? - India Today",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTm9WUWN2YlF4aHQ2Rkt4OGIzS2k3bVU3RlAtQkdabFJmU093a1JoWkROUlpoejA4X3dfRWNzdlZ0M0RSaW5KdVFwSTctSEFCT0gzd1lJakZOZXptMDRIV0RwQi13ZVJ4RDk2ZEU0NXNhTzh4M0ttaVIyNGZicHVEeUJjV2VzZTZIVEhBUGhNTmdzbGtFVTJvSE9iY1owWFR5ZHI2d3VzT21KaVhuZjdKNTVfYml2LXFDUDRYWkdRb2pRU0k?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.13,
+          "published": "12:47 02-Apr"
+        },
+        {
+          "title": "IT, Rupee Rally Masks Indian Market Weakness - Whalesbook",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVEtQm5oZ3JWTy1hMnhNNHRVMUVQRFFJWFRPa1BvUkxlMlk1THhVaXF6SlJHcUlRa3lOTHZDMFp5RWVfd0FfVzB5S0lWUWJ4VkFWR0wybW1WTWNpQkxHV3FLOU16U3pQVW5kWDhoRzNjTjRNcVBBVEZ5Z3VoME12VWdVUV9oWVk5cmlCZlFxeUp3aDQwb05DdWxGdHo5bjZEVEhDTXU2dXlEaUNPMVN0dzRMV0Uwd1k?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.67,
+          "published": "01:53 03-Apr"
+        },
+        {
+          "title": "Sanofi India Limited Announces 70th Annual General Meeting Scheduled for April 29, 2026 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZnlLdHV2VXN0cTEyalE5ajNMLTVvY2Vla2lieTRhNGpRUjZFejBaaW1xYWtvbmN3NmQwd1pHaXBxaWVFT25SQ05TTTNYUlg2NVVHRW9ITlptcEdQdUxFUG1GMW5NYU8yUjN4amFzMXAxeFI3dXE1bjN0R2ZkTWphSWR4cTh3TFRKY1l6STEzWTRSMnpNNnV5UEpjUDNfZE42UUs3N2hod2ZSQkRxaHg0dURHNEFJRm9ONnAwU1RIV2g3LWNPNmdBN2NxQTBKZEZWNTljc0k2bUxHVjA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.34,
+          "published": "17:57 02-Apr"
+        }
+      ]
+    },
+    "HDFCBANK": {
+      "signal": "NEUTRAL",
+      "score": -0.1877,
+      "confidence": 0.13,
+      "news_count": 10,
+      "summary": "HDFCBANK shows a NEUTRAL signal (score: -0.19) based on 10 news items from Google News. Sentiment is broadly negative. Top headlines: Share price targets: Eternal, Bharti Airtel, SBI among 15 stock picks; HDFC Bank; HDFC Bank penalises 12 execs for role in mis-selling AT1 bonds - The Economic Ti; Q4 impact: Bank stocks slump up to 32% in 3 months, but brokerages bet on SBI, H.",
+      "price": {
+        "symbol": "HDFCBANK",
+        "current_price": 750.9,
+        "previous_close": 742.25,
+        "day_high": 755.0,
+        "day_low": 726.65,
+        "volume": 49305703,
+        "avg_volume": 40848275,
+        "market_cap": 11558828638208,
+        "pe_ratio": 16.749945,
+        "52w_high": 1020.5,
+        "52w_low": 726.65,
+        "sector": "Financial Services",
+        "industry": "Banks - Regional"
+      },
+      "options": {
+        "symbol": "HDFCBANK",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-04-03T09:42:57.872325+00:00"
+      },
+      "top_news": [
+        {
+          "title": "Share price targets: Eternal, Bharti Airtel, SBI among 15 stock picks; HDFC Bank out, Kotak Bank in - businesstoday.in",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOHQxcUxPLXBKZnh5Z3FGRXIyZlRhY2FWcDB6QnA1emRuVGJzSjVkM20yQ0htSzFScHpXdVFEWTJsMmFCeUE2WnRkRkNNOWJXbmVWZ096RFdJN1dXZ2RhVENBbE5BUWJWV2tmWGxfN19mdGp2TzJaNk50RkxwT0dGdjRTVDRBb1BYRi1LZGF5b0FYS1NSeFY3UXp2TFVfc3pNRDc1UUcxNGREV2RHSXFGNzZ1NHZzYnNlX3VrOHVPM0hRV29zZjJuMXJoamtsUFRkWFdMWW1LMnpqWXlDVS00cjc3RnU5cHZwakR2a29zSjZZUjJKbk4xdjIzRExybzFhczQ00gGIAkFVX3lxTE42OWU5OW1JNnJUNHUxczBjUkJqR01NNGtfSmhLeTV6QWlsUDFkRm5zUGJlZmp0TnlkUVl5OC1jOXl5TkhBMGRVSWJOS1BtTm9SaUt3TFh4SFRJaS1rdFNucFlhTlA1SnRiOW9kejFYakNsLWEzbVJTd2tXemprOGxTVXl2UUhzVW1HVTcwUXRnd2hOemFwanB3elc1Y0gxa0ZfMkhxc0VqbWFoemY0N3Vnbl9IYkpCNktld1RuZTQxVFlIRU1BR1pNamlPNjZfOXVBUkhLcVdCRm5sUTJwUWpDaGQ1WUlBdWZZYzl1MDJsVmYyYjYyVVp2M1Z4TkRlOTl5SHBMODgzTQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4498,
+          "reason": "Rule-based: no signals",
+          "freshness": 0.85,
+          "published": "06:14 03-Apr"
+        },
+        {
+          "title": "HDFC Bank penalises 12 execs for role in mis-selling AT1 bonds - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdkhFUXUtdFNNeFVEdFlpMjFLS01MQWdtbmY2Qm1uWEJsR1RoQjgyYUdYRmVid2Z4SVdFa3QxTElzMUk1dFQ4eEFpd2I5LUxDN2g1ekdKQmZfRjF5M2NvdGNqdThqWEdXVG55Z2xTZDBqRzQtWUdGX0hVSk9vdGQwTzdLaGRucE1TbzBmOTlIWlhkSmZ5VFZxRlU3RGxVb1Nfdlk0aGcxSUlZNzNSeENJV2RFSk5DdzVFYnFjWG9hQm9NTDU4M0JrX1Z3c3VCRzV4ZFlGN0E4SdIB1wFBVV95cUxQdkhFUXUtdFNNeFVEdFlpMjFLS01MQWdtbmY2Qm1uWEJsR1RoQjgyYUdYRmVid2Z4SVdFa3QxTElzMUk1dFQ4eEFpd2I5LUxDN2g1ekdKQmZfRjF5M2NvdGNqdThqWEdXVG55Z2xTZDBqRzQtWUdGX0hVSk9vdGQwTzdLaGRucE1TbzBmOTlIWlhkSmZ5VFZxRlU3RGxVb1Nfdlk0aGcxSUlZNzNSeENJV2RFSk5DdzVFYnFjWG9hQm9NTDU4M0JrX1Z3c3VCRzV4ZFlGN0E4SQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4783,
+          "reason": "Rule-based: no signals",
+          "freshness": 0.74,
+          "published": "03:37 03-Apr"
+        },
+        {
+          "title": "Q4 impact: Bank stocks slump up to 32% in 3 months, but brokerages bet on SBI, HDFC Bank, 6 more stocks. C - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNDlGRFdLR0VqeUhzVzBvaVh0UndmSVFxamhpUTNvZFZfdW5hX2VlbHpMZXN2clBHbUZMMXJGZVotV2Vkcmc3cW9LaTBMRHVESElFYVVNbkZEZUt1TjhYMURTQ3lzRHU2OVNjOWE4Y0JfaGYxcUxnaHlvOFRsNmFURVdhMmxWSVVfRzRtaUVVNTdMdm9Bc0VydXdXcGZCd2F1dDBWYXlRRVRSLXQ1VFBOcjNZTjNueXI4cUQ0dXhpSFB6MTYxc0w1WkZVVHlsMUtXdjlLckZodmdhdy1FOGRGUl9UTEt3XzVRVkd2WnIzMGE2LWo1WnBVZkJ2RDV5OG9IamoxUFlGczYxNnpGXzJmd2d6dEPSAZQCQVVfeXFMTTQ5RkRXS0dFanlIc1cwb2lYdFJ3ZklRcWpoaVEzb2RWX3VuYV9lZWx6TGVzdnJQR21GTDFyRmVaLVdlZHJnN3FvS2kwTER1REhJRWFVTW5GRGVLdU44WDFEU0N5c0R1NjlTYzlhOGNCX2hmMXFMZ2h5bzhUbDZhVEVXYTJsVklVX0c0bWlFVTU3THZvQXNFcnV3V3BmQndhdXQwVmF5UUVUUi10NVRQTnIzWU4zbnlyOHFENHV4aUhQejE2MXNMNVpGVVR5bDFLV3Y5S3JGaHZnYXctRThkRlJfVExLd181UVZHdlpyMzBhNi1qNVpwVWZCdkQ1eThvSGpqMVBZRnM2MTZ6Rl8yZndnenRD?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3961,
+          "reason": "Rule-based: 1\u2191 1\u2193",
+          "freshness": 0.79,
+          "published": "04:40 03-Apr"
+        },
+        {
+          "title": "HDFC Bank Receives Independent ESG Rating of 61 from ESG Risk Assessments & Insights Limited - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdTN2X3lVUnlpTXdPcmowbHZicm1VUzdXa01FeUVrRkhQV3BFWXdDaXVuM0dYT1dmOGdmZEJud2J1SE4wb2t3YzJsN2dwYURNMi1pVmlhZWFSczBlRGprWGI4cXUxS2IzRW5yY25RdzVjQnFsckdaYUtwWWE1OUNjd2I5Q3NDNW50TDVOSTVhZktSU1RXc2FHQ3RGdW1yaUdpdERvV09ySmRiUjJCUkVFZENNdTR5TVVFbXkwR1BfTW1ueUQ5Mlhhb0dzdWFxSXdST1N3WVpxcW5yaXA1dUpXVg?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.85,
+          "final_score": -0.6989,
+          "reason": "Rule-based: 0\u2191 1\u2193",
+          "freshness": 0.37,
+          "published": "18:32 02-Apr"
+        },
+        {
+          "title": "SBICAP Trustee unlocks pledged shares in HDFC and ICICI Bank, reducing holdings to ZERO - Details - ET Now",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPak1HcmNNMDN4clNyaVdTUGdXUVY3WGo4WGFPUEFxQzhFNXJfekQwU0h2MmlaU3NUbC1TMFlteWU0czluajFfeXpvbUJ2cW9sN2xOMzJuWHRTcnU3cVB2UVpRa2kyWHo3TEZuM3BYOW9iMlZGUjFySzg5UjhJVmpIVjN6dkZGWVY4aFhCMWViQUh0THJZcnFnNlBfX01VbHFwYkpiYUwwUXZxaS1LWndGN3B3dGcxT05wWVdXMGw2VmI3ZDhFeUtxYUpIY0tPYVNzZ0ZwR3dTNldLdU05VmtjakxxMnPSAeQBQVVfeXFMT2pNR3JjTTAzeHJTcmlXU1BnV1FWN1hqOFhhT1BBcUM4RTVyX3pEMFNIdjJpWlNzVGwtUzBZbXllNHM5bmoxX3l6b21CdnFvbDdsTjMyblh0U3J1N3FQdlFaUWtpMlh6N0xGbjNwWDlvYjJWRlIxcks4OVI4SVZqSFYzenZGRllWOGhYQjFlYkFIdExyWXJxZzZQX19NVWxxcGJKYmFMMFF2cWktS1p3Rjdwd3RnMU9OcFlXVzBsNlZiN2Q4RXlLcWFKSGNLT2FTc2dGcEd3UzZXS3VNOVZrY2pMcTJz?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.88,
+          "published": "06:48 03-Apr"
+        },
+        {
+          "title": "Indices plunge 2%, then ride rupee rebound to log gains - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLVcycDY1dXM4aS14SklBelFNeDRWQmtUUGZyaUdacDl4ZF9SX3JTNjZSSDFaYnFobW1SSVhWaE0tOUphc2ZvZGl0WVJBUmJUN2daWnhPSXh4TGRTQ1N0MnhUaFlHbExuSjNaZEFGdndKeV9yS3BzYVZqbE85YmZJNFJxNHVGZ1R5aFlra3RxUWFlZklkai1VaXhlS3c5eUtCeF93T0FlUExieS13bUdoMmFudDg2NTB3MTlNeE1ieExXRmQ4QjRiTlVHY9IBywFBVV95cUxOLVcycDY1dXM4aS14SklBelFNeDRWQmtUUGZyaUdacDl4ZF9SX3JTNjZSSDFaYnFobW1SSVhWaE0tOUphc2ZvZGl0WVJBUmJUN2daWnhPSXh4TGRTQ1N0MnhUaFlHbExuSjNaZEFGdndKeV9yS3BzYVZqbE85YmZJNFJxNHVGZ1R5aFlra3RxUWFlZklkai1VaXhlS3c5eUtCeF93T0FlUExieS13bUdoMmFudDg2NTB3MTlNeE1ieExXRmQ4QjRiTlVHYw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.74,
+          "published": "03:27 03-Apr"
+        },
+        {
+          "title": "Sensex rebounds 1,800 points from day's low\u2014 Key highlights from Indian stock market today - Mint",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUliOV92WkVhM21nRGdIQ0NxM3lHUmlHSjB5V3JPQllTSk56djNRQktJQVpVNHloTFJqdjdTTVItRmJFWnZqSmd3LU9QTTE2MTZxR0JVV01IVTF1WnNlMUp0eWloMDA3cURJRWtMM3N1RXNpbm1qSk5BOE5jRTFKTWJ4QlpWTEJ1UVpRRFNEU0JOUjB4c2MySG5mclU5UnF6Tm9TLVFPb2hkUnpRbExDNm9sMXUteGtGUE5FbnM1SU5oS1V3aWEtTG9WMHlIVURKNEdrUTNhUE9hZzVEamNSSy1BLWVmODdCZEQzQXgxQdIB9AFBVV95cUxNejlGRy1USW01Q1h6Y3BYUkNEYm5fTDlJc3hfRzJjNnY4SmZ1cW1YOVJjcTZOeXRxU1pWN1FVN0FFYXdnb1lkcEt6c2hXZUp5Tkl3cXdSSkZJbkg4cENVUE5wVUllOHg0VGRZOG9pN0dyTXFPbkdIV0V2NUdieC1YUTY0eHVtUjBDTWVWY0c0M0VqZFVfZXF2cUpodFhGeDZPb3ZZWnVnbkFBZVN3T0Ria3VBT241QklIM0JaYWNqVXpMWjBaQkkwZVUxYjJVblFXNWYtT3pDT1diWHpSaXJlcDBKNEw5Y1h5Tlp0R29DcDk1U2oy?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.02,
+          "published": "10:11 02-Apr"
+        },
+        {
+          "title": "The architecture of resilience: Why India\u2019s private credit stands apart - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSXYxSTZoT3VhWU1FU3kzOE0weTZBTnMzeGE0a0llRE8wSjhTQmxJcDVGVl82WjN2ODB2ZE9PY2czMF9QNldfalg0RnhjRDlqNE9lS2xxZ3hnVW53bVFmV2N4OGlfRHpBYmdlMVlJcUZmY3Nsb0dEMXdRdUlSdFRBMEM0R1YzT1ZWaUpyQnBmVjVXbkxFeVVVN2xBNV8xSlJVbzZvNmt3dUpMM2t0dlVaX09vOVpiSUFjSDFoYmFET0Q4YU5qbXNnN1hWUU12SHRBdDZYek4xMHJiNEJaSkhsUNIB4AFBVV95cUxQSXYxSTZoT3VhWU1FU3kzOE0weTZBTnMzeGE0a0llRE8wSjhTQmxJcDVGVl82WjN2ODB2ZE9PY2czMF9QNldfalg0RnhjRDlqNE9lS2xxZ3hnVW53bVFmV2N4OGlfRHpBYmdlMVlJcUZmY3Nsb0dEMXdRdUlSdFRBMEM0R1YzT1ZWaUpyQnBmVjVXbkxFeVVVN2xBNV8xSlJVbzZvNmt3dUpMM2t0dlVaX09vOVpiSUFjSDFoYmFET0Q4YU5qbXNnN1hWUU12SHRBdDZYek4xMHJiNEJaSkhsUA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.81,
+          "published": "05:17 03-Apr"
+        },
+        {
+          "title": "SBI Trustee Cuts Ties: HDFC And ICICI Shares Linked To Sky Gold Freed - Republic World",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2IyaW9pU19tYlkwMHRvOHV3anUtcWFZazZmNFVwLThxQy1oS2UwelBLbGxya2s2X3ZCcGl4ZHptbzF6Sl9RQUQwQy1JWGZSajd2aGd0VzdlUXRUR2RaanQxalRKNGxob25SR052QW5XRUxfVEdiTWRrRXNIdUtaODZPMm5pdGNvbk5XT0VBYzg5Z9IBlwFBVV95cUxPNS1EWnVoNzFuNVlXVnJlb1JhVUU1V3dXb0N4MERCeXJ0Ry1OdXhjWmJYUkNTMkN3YkxaajhoNlBCMll1cjF2eDgwZzdKUXNFRS1NRF9KX1hvbnllN05ySjkwNURFVUE3dkJOdTNLNk9WQUV4Qk53d0l0YmFJcWpaV0VrV2pVb2lDdVpxUFJwWkFvekliN1Rn?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.82,
+          "published": "05:23 03-Apr"
+        },
+        {
+          "title": "Iran war, earnings hit and more: 70 stocks brokerages pick from a ravaged Indian market for FY27 - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMHlTWkQ0aGpDNzhpYWVzZzRuTVVXVFlVM2pDdWxiVXRJYzFBX2N1VEFIdFRYOTA5R3FINk9GMHV4THFmUE82RHpsUjF6YkpFdEdXTnIwR3BFaWtCaFlCRjJGN0VwNHZkQmJYS2R3NkxGaktvS1M2aFpTLTY4Nlo5YmtxVURENlZWbC05LWNNV1hnelpLaF9wdXdhMUdNRWdxOW1MdUNueGlDd2tVUGgtV1NYQ1BwUUZrWWRHbEhLZW55clNJWWxRV3U1ZXNSTUZiSGxuZkZZc0RjbExKYk1keVZFOWYtcTR4ald6Wjh5WExTcDlmOUZxZDBrTmVWSGpvQUHSAYICQVVfeXFMTjB5U1pENGhqQzc4aWFlc2c0bk1VV1RZVTNqQ3VsYlV0SWMxQV9jdVRBSHRUWDkwOUdxSDZPRjB1eExxZlBPNkR6bFIxemJKRXRHV05yMEdwRWlrQmhZQkYyRjdFcDR2ZEJiWEtkdzZMRmpLb0tTNmhaUy02ODZaOWJrcVVERDZWVmwtOS1jTVdYZ3paS2hfcHV3YTFHTUVncTltTHVDbnhpQ3drVVBoLVdTWENQcFFGa1lkR2xIS2VueXJTSVlsUVd1NWVzUk1GYkhsbmZGWXNEY2xMSmJNZHlWRTlmLXE0eGpXelo4eVhMU3A5ZjlGcWQwa05lVkhqb0FB?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.95,
+          "published": "08:33 03-Apr"
+        }
+      ]
+    }
+  },
+  "general_news": [
+    {
+      "title": "Shankara Buildpro Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/BUILDPRO_03042026145720_Filing.pdf",
+      "sentiment": 0.85,
+      "final_score": 0.1043,
+      "reason": "Rule-based: 1\u2191 0\u2193",
+      "freshness": 1.0,
+      "published": "14:57 03-Apr"
+    },
+    {
+      "title": "Best bet to outperform in the stock market: Nithin Kamath of Zerodha has this advice for retail investors",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/best-bet-to-outperform-in-the-stock-market-nithin-kamath-of-zerodha-has-this-advice-for-retail-investors-11775204364975.html",
+      "sentiment": 0.85,
+      "final_score": 0.0758,
+      "reason": "Rule-based: 1\u2191 0\u2193, 1 macro, 2 corp-action",
+      "freshness": 0.95,
+      "published": "14:06 03-Apr"
+    },
+    {
+      "title": "F&amp;O Talk: Is rebound from Thursday's low a sign of reversal or a bull trap? Sudeep Shah's take on market mood",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fo-talk-is-rebound-from-thursdays-low-a-sign-of-reversal-or-a-bull-trap-sudeep-shahs-take-on-market-mood/articleshow/129996936.cms",
+      "sentiment": 0.85,
+      "final_score": 0.0699,
+      "reason": "Rule-based: 1\u2191 0\u2193, 3 macro",
+      "freshness": 0.93,
+      "published": "13:30 03-Apr"
+    },
+    {
+      "title": "IT sector Q4 results preview: Expect muted earnings growth, stable margins; TCS, Infosys, Coforge among key stock picks",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/it-sector-q4-results-preview-expect-muted-earnings-growth-stable-margins-tcs-infosys-coforge-among-key-stock-picks-11775206909087.html",
+      "sentiment": 0.85,
+      "final_score": 0.0603,
+      "reason": "Rule-based: 2\u2191 0\u2193, 2 macro",
+      "freshness": 0.98,
+      "published": "14:46 03-Apr"
+    },
+    {
+      "title": "Upcoming IPOs: Punjab Carbonic, Sadbhav Futuretech, Bvishal Oil and Energy file draft papers with SEBI for IPO",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/ipo/upcoming-ipo-punjab-carbonic-sadbhav-futuretech-bvishal-oil-and-energy-files-draft-papers-with-sebi-for-ipo-11775197421551.html",
+      "sentiment": 0.85,
+      "final_score": 0.0547,
+      "reason": "Rule-based: 1\u2191 0\u2193, 3 macro",
+      "freshness": 0.88,
+      "published": "12:17 03-Apr"
+    },
+    {
+      "title": "Silky Overseas Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/SILKYOVERSEAS_03042026151050_Reg_31_4__of_SEBI__SAST_.pdf",
+      "sentiment": 0.08,
+      "final_score": 0.0404,
+      "reason": "Rule-based: 2 macro, 1 corp-action",
+      "freshness": 1.0,
+      "published": "15:12 03-Apr"
+    },
+    {
+      "title": "Oriental Trimex Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/ORIENTALTL_03042026150340_Annual_Disclosure_Under_Regulaiton_31_4__Of_SEBI__SAST__2011.pdf",
+      "sentiment": 0.08,
+      "final_score": 0.0404,
+      "reason": "Rule-based: 2 macro, 1 corp-action",
+      "freshness": 1.0,
+      "published": "15:04 03-Apr"
+    },
+    {
+      "title": "Bank of Baroda Q4 update: PSU lender reports 14% YoY growth in global business; deposits rise 12%",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/bank-of-baroda-q4-update-psu-lender-reports-14-yoy-growth-in-global-business-deposits-rise-12/articleshow/129993742.cms",
+      "sentiment": 0.85,
+      "final_score": 0.0235,
+      "reason": "Rule-based: 1\u2191 0\u2193, 3 macro",
+      "freshness": 0.77,
+      "published": "09:47 03-Apr"
+    },
+    {
+      "title": "West Asia crisis: Govt discusses ways to scale up production of induction heater",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/west-asia-crisis-govt-discusses-ways-to-scale-up-production-of-induction-heater/articleshow/129997016.cms",
+      "sentiment": 0.85,
+      "final_score": 0.0204,
+      "reason": "Rule-based: 3\u2191 0\u2193, 1 macro",
+      "freshness": 0.93,
+      "published": "13:37 03-Apr"
+    },
+    {
+      "title": "Rupee logs biggest gain in 12 years",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-biggest-gain-in-12-years/articleshow/129992898.cms",
+      "sentiment": 0.85,
+      "final_score": 0.0178,
+      "reason": "Rule-based: 3\u2191 0\u2193, 2 macro",
+      "freshness": 0.74,
+      "published": "08:51 03-Apr"
+    },
+    {
+      "title": "Rajesh Palviya of Axis Sec suggests Voltamp Transformers, Shilpa Medicare, Persistent Systems shares to buy on April 6",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/rajesh-palviya-of-axis-sec-suggests-voltamp-transformers-shilpa-medicare-persistent-systems-shares-to-buy-on-april-6-11775189087677.html",
+      "sentiment": 0.283,
+      "final_score": 0.0176,
+      "reason": "Rule-based: 2\u2191 1\u2193, 4 macro",
+      "freshness": 0.78,
+      "published": "09:55 03-Apr"
+    },
+    {
+      "title": "Elon Musk\u2019s SpaceX eyes over $2 trillion valuation in upcoming IPO",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/elon-musks-spacex-eyes-over-2-trillion-valuation-in-upcoming-ipo/articleshow/129993317.cms",
+      "sentiment": 0.85,
+      "final_score": 0.0135,
+      "reason": "Rule-based: 1\u2191 0\u2193, 1 macro, 2 corp-action",
+      "freshness": 0.75,
+      "published": "09:06 03-Apr"
+    },
+    {
+      "title": "Aamir Khan\u2019s pay-per-view bet tests India\u2019s OTT market",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/industry/media/aamir-khan-pay-per-view-bet-india-ott-market-11775029331088.html",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.01,
+      "published": "15:23 02-Apr"
+    },
+    {
+      "title": "India\u2019s Russian oil imports surge 90% amid Hormuz disruption",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-russian-oil-imports-surge-90-amid-hormuz-disruption/articleshow/129997572.cms",
+      "sentiment": 0.85,
+      "final_score": -0.002,
+      "reason": "Rule-based: 2\u2191 0\u2193, 1 macro",
+      "freshness": 0.96,
+      "published": "14:21 03-Apr"
+    },
+    {
+      "title": "Blackstone-backed EPL unlocks new growth avenue with Indovida merger",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/mark-to-market/blackstonebacked-epl-new-growth-avenue-indovida-merger-toothpaste-tubes-rigid-packaging-revenue-synergies-11775194979350.html",
+      "sentiment": 0.85,
+      "final_score": -0.0037,
+      "reason": "Rule-based: 1\u2191 0\u2193, 1 macro, 1 corp-action",
+      "freshness": 0.88,
+      "published": "12:14 03-Apr"
+    },
+    {
+      "title": "Indian realty pivots to institutional model; emerging segments to drive growth",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/indian-realty-pivots-to-institutional-model-emerging-segments-to-drive-growth/articleshow/129995887.cms",
+      "sentiment": 0.85,
+      "final_score": -0.0041,
+      "reason": "Rule-based: 1\u2191 0\u2193, 1 macro, 1 corp-action",
+      "freshness": 0.87,
+      "published": "12:12 03-Apr"
+    },
+    {
+      "title": "Jindal Stainless Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_1645726_03042026022541_WEB.xml",
+      "sentiment": 0.16,
+      "final_score": -0.0073,
+      "reason": "Rule-based: 2 corp-action",
+      "freshness": 1.0,
+      "published": "14:25 03-Apr"
+    },
+    {
+      "title": "Jindal Stainless Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/JSL_03042026142219_JSLSEIntimationOysterAdditionalAcquisitionsd.pdf",
+      "sentiment": 0.16,
+      "final_score": -0.0073,
+      "reason": "Rule-based: 2 corp-action",
+      "freshness": 1.0,
+      "published": "14:22 03-Apr"
+    },
+    {
+      "title": "HUL board to meet on April 30 to approve Q4, FY26 results; dividend in focus \u2014 details here",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/hul-share-price-in-focus-hul-sets-board-meeting-date-to-declare-dividend-q4-results-2026-details-here-11775195755110.html",
+      "sentiment": 0.85,
+      "final_score": -0.0078,
+      "reason": "Rule-based: 1\u2191 0\u2193, 1 macro, 1 corp-action",
+      "freshness": 0.86,
+      "published": "11:54 03-Apr"
+    },
+    {
+      "title": "Q4 impact: Bank stocks slump up to 32% in 3 months, but brokerages bet on SBI, HDFC Bank, 6 more stocks. Check why",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/q4-impact-bank-stocks-slump-up-to-32-in-3-months-but-brokerages-bet-on-sbi-hdfc-bank-6-more-stocks-check-why/articleshow/129994128.cms",
+      "sentiment": -0.17,
+      "final_score": -0.0183,
+      "reason": "Rule-based: 2\u2191 3\u2193, 4 macro",
+      "freshness": 0.79,
+      "published": "10:10 03-Apr"
+    },
+    {
+      "title": "De-dollarisation, war, and debt: Why gold is regaining monetary relevance",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/views/de-dollarisation-war-and-debt-why-gold-is-regaining-monetary-relevance/articleshow/129994795.cms",
+      "sentiment": 0.85,
+      "final_score": -0.0193,
+      "reason": "Rule-based: 1\u2191 0\u2193, 2 macro",
+      "freshness": 0.82,
+      "published": "10:55 03-Apr"
+    },
+    {
+      "title": "The architecture of resilience: Why India\u2019s private credit stands apart",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-architecture-of-resilience-why-indias-private-credit-stands-apart/articleshow/129994601.cms",
+      "sentiment": 0.85,
+      "final_score": -0.0217,
+      "reason": "Rule-based: 1\u2191 0\u2193, 1 macro, 1 corp-action",
+      "freshness": 0.82,
+      "published": "10:47 03-Apr"
+    },
+    {
+      "title": "Indices plunge 2%, then ride rupee rebound to log gains",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indices-plunge-2-then-ride-rupee-rebound-to-log-gains/articleshow/129993271.cms",
+      "sentiment": 0.0,
+      "final_score": -0.0267,
+      "reason": "Rule-based: 2\u2191 2\u2193, 4 macro",
+      "freshness": 0.74,
+      "published": "08:57 03-Apr"
+    },
+    {
+      "title": "Axis picks 5 smallcap stocks that can rally up to 60%. How many are in your portfolio?",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-picks-5-smallcap-stocks-that-can-rally-up-to-60-how-many-are-in-your-portfolio/slideshow/129993885.cms",
+      "sentiment": 0.85,
+      "final_score": -0.0269,
+      "reason": "Rule-based: 3\u2191 0\u2193, 1 macro",
+      "freshness": 0.78,
+      "published": "09:50 03-Apr"
+    },
+    {
+      "title": "Dollex Agrotech Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/DOLLEX_03042026150049_Annoucement_Reg31.pdf",
+      "sentiment": 0.08,
+      "final_score": -0.028,
+      "reason": "Rule-based: 1 macro, 1 corp-action",
+      "freshness": 1.0,
+      "published": "15:02 03-Apr"
+    },
+    {
+      "title": "Ruchira Papers Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/RUCHIRA_03042026145448_REG_31_4_.pdf",
+      "sentiment": 0.08,
+      "final_score": -0.028,
+      "reason": "Rule-based: 1 macro, 1 corp-action",
+      "freshness": 1.0,
+      "published": "14:54 03-Apr"
+    },
+    {
+      "title": "Global Pet Industries Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/GLOBALPET_03042026145224_Stock_Exchange_Intimation.pdf",
+      "sentiment": 0.08,
+      "final_score": -0.028,
+      "reason": "Rule-based: 1 macro, 1 corp-action",
+      "freshness": 1.0,
+      "published": "14:53 03-Apr"
+    },
+    {
+      "title": "Jeena Sikho Lifecare Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/JEENASIKHO_03042026144044_Intimation_74_5__quarter_ended_31_03_2026-_sign.pdf",
+      "sentiment": 0.08,
+      "final_score": -0.028,
+      "reason": "Rule-based: 1 macro, 1 corp-action",
+      "freshness": 1.0,
+      "published": "14:40 03-Apr"
+    },
+    {
+      "title": "Bajaj Auto sales jump 20 per cent to 4,45,377 units in March",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/industry/auto/two-wheelers-three-wheelers/bajaj-auto-sales-jump-20-per-cent-to-445377-units-in-march/articleshow/129994907.cms",
+      "sentiment": 0.85,
+      "final_score": -0.031,
+      "reason": "Rule-based: 4\u2191 0\u2193",
+      "freshness": 0.85,
+      "published": "11:33 03-Apr"
+    },
+    {
+      "title": "Eternal, SBI, Bharti Airtel, 6 other stocks can rally up to 57%. How many do you have?",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-sbi-bharti-airtel-6-other-stocks-can-rally-up-to-57-how-many-do-you-have/slideshow/129994475.cms",
+      "sentiment": 0.51,
+      "final_score": -0.0334,
+      "reason": "Rule-based: 4\u2191 1\u2193, 1 macro",
+      "freshness": 0.8,
+      "published": "10:24 03-Apr"
+    }
+  ]
+}

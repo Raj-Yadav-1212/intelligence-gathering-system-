@@ -1,0 +1,946 @@
+{
+  "generated_at": "2026-03-29 04:05 UTC",
+  "market_overview": {
+    "signal": "NEUTRAL",
+    "score": -0.2725,
+    "total_news_items": 131,
+    "nifty_pcr": 0,
+    "banknifty_pcr": 0,
+    "nifty_oc_sentiment": "BEARISH"
+  },
+  "watchlist_signals": {
+    "RELIANCE": {
+      "signal": "WATCH",
+      "score": -0.3644,
+      "confidence": 0.279,
+      "news_count": 9,
+      "summary": "RELIANCE shows a WATCH signal (score: -0.36) based on 9 news items from Google News. Sentiment is broadly negative. Top headlines: BSE, NSE Remain Shut For Ram Navami - BW Businessworld; HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx; AU Small Finance Bank Stock: Growth Leader in India's Small Finance Banking Sect.",
+      "price": {
+        "symbol": "RELIANCE",
+        "current_price": 1348.1,
+        "previous_close": 1413.1,
+        "day_high": 1404.7,
+        "day_low": 1345.0,
+        "volume": 23256522,
+        "avg_volume": 13872842,
+        "market_cap": 18243125248000,
+        "pe_ratio": 21.931023,
+        "52w_high": 1611.8,
+        "52w_low": 1114.85,
+        "sector": "Energy",
+        "industry": "Oil & Gas Refining & Marketing"
+      },
+      "options": {
+        "symbol": "RELIANCE",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:57:51.008389+00:00"
+      },
+      "top_news": [
+        {
+          "title": "BSE, NSE Remain Shut For Ram Navami - BW Businessworld",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa051TUUxYzdOQzNJX2Jxc1V3TXpLOXd4NGNiam5JUFFlWTRkRWdvYUtOLUxyUS1lczQyRHRETGgxQ2Z5VkpyS2UzQmRIeUtjOWpjZ1dudGtNTnhCdmVNNDI0Z1EzRXFJVDV6WXN4RHZaSXl0WnR5TklfM2x0b0I3a0NPMFc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3908,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.82,
+          "published": "23:37 28-Mar"
+        },
+        {
+          "title": "HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2t5ajFaaktzLUotOW5QY1JHVWtmUHNDdjVEZlRuUW5HWHlIaHVYRHlEbjE0MHgyTVc1N3NHeXlrbHpoWHZFdnR4S0dyZ0NlVHhoNHlvQUI3MG43T0dSR0FWeFd6OGsybzhkMURISERVN0R2MFo4RDEtNlJnUmpldU1Rd0RTYU82REJVcHJRUWNMWE1KS25Ia2ppak5seEk3d3ZTOHZyTVR6Q09ucG5qZ0tfWmJkWWVjZUhVME1YdU04ei1VVXh3?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4561,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.57,
+          "published": "17:36 28-Mar"
+        },
+        {
+          "title": "AU Small Finance Bank Stock: Growth Leader in India's Small Finance Banking Sector Amid Expanding Re - AD HOC NEWS",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0tGYTgxYWFETE54T0tyeUtJVkpRNG1uQmRxN21zMFAzVVhWX0R4VUdaUEtJcFhGQjNKUG05NVZGUDlEZ3dFVFhjdHZzWmprd0UzZTh4TWdfTDJIeFh4ZW5jeEdjQmhzV3NXUkIzTkk3RUFUYlhnYmhKRW5PUFVuTXpwdDlFSjdnU21helFMWDNQWTB5ZXZLeVdoQ0JKYnU0N1U1WTJ2NlM0WURiQlJPdjFJRGQwbDBJNVN5RkNzNThLTWc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3869,
+          "reason": "Rule-based: 1\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.66,
+          "published": "19:47 28-Mar"
+        },
+        {
+          "title": "MedPlus Health Services Schedules Board Meeting for May 29, 2026 to Consider Q4FY26 Financial Results - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb1NPQUFpNFppOFhoNUZYNHNNM09WaTZHdkp4WEpwc1JhY1lWbkxDVzFDVnNxVTUtQUlQeUJ4YWdqdFgxM01SUVZZTmJ2SmZYazNzd0ZHNFV5Y2hJdW1hRUwybUdKNnFhc2hqNm5oU2hYSU5EYjhqalVXVXE4RHJha2g1MThkUWFkSW5SSHJHRE00OVgzZElGZkdHcF9KT2U0MjA4WTdiUE12c0xucW9Nb1FaRUdHX1kyTWRqWkFFc1NvamhrbzNBeXMwd1VKV0t6cVUzMk5lblZrQTMzN1Uya2RGanJkcDBicmo5WjNR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4094,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.53,
+          "published": "16:37 28-Mar"
+        },
+        {
+          "title": "Reliance Industries Ltd Stock: Diversified Giant Faces Recent Pressure Amid Jio Delays and O2C Tailw - AD HOC NEWS",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHZSbEJYbHRleTdkdUJIbGVhS1ZreHhyb2psTHlnX0V2NF9lX19taUZUTVJNYkRIY2syZldTY21hREI0TW9xNm1JaWhNZ1htbDZZNE00T2Q3Y1ZwOU1iT2JhSTFIM01zdmRZRXJlNm1RcWg1TEY3eF9iQ3pDcG8xcVhSUnFPRzFHcXk1aUowbkVwMEIwellNMDBWb3VkTWNfVXpVeUNVekhQR0JBVDFiTUdZQS0zVDhEY0ZBN2dDRFJuOG8tLTdR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4318,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.47,
+          "published": "15:20 28-Mar"
+        },
+        {
+          "title": "Eicher Motors Ltd Stock: Royal Enfield's Global Growth Engine and Premium Motorcycle Leadership in E - AD HOC NEWS",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTjRzYkpNMDFHenJYSGxmZDVSWXh4UWJvLVotN2tHQktfNGVuTVFpWXYyWXN5V2F5Ry1TeTdiYmZjc0NOdWluU0hsWDREcFE1ZkEzd3hZSVEtN3RORk53aHpMZ0o2Szh4eW4tYXUwdVBKeDRxR21mdWdqM0txcGNiWnYxWTgwNDEzUHktU2RiZG9nMzB6QUVtc0Q0R1JrcVNGenpRN3d3Z2N5VlpkelpDVmxvSDBaeFNKelVXYmNvdlhZQlZFS1JlNVh5Yw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.8,
+          "final_score": -0.1751,
+          "reason": "Rule-based: 1\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.96,
+          "published": "03:02 29-Mar"
+        },
+        {
+          "title": "CMPDI IPO allotment: Did you receive Coal India subsidiary's shares? Check status, GMP, issue timeline - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNRy1EbFVQOHBrUWNya21IQV9VWFJNX3FGNmZVYmhHbEN1UHFNQ21ESDR0QjljM0JoTkNxdGpQYjB2UTRJWGlURjRjekxlTmNLd3RUam9jemZRTExPSTMwel9JUG01aEFjOUdBaHZXbnRiM0NoQ2RianNBdXcxSnRra2Q0V3hwZGVMVEI3ajlEYXJ4US11dnVuZUtvN3QtOU02WGRfY3hNRjN2X3VDUUUxdk1iZlZGcjVqenFGOWVacFllT1ZBTVdnVWtERmJrbXF1cm9yU2FEeG5PcjRuN05fMnpobWlQUHFaS0xYRjVtOTRvWW14N2JSR0t2WlNuZTlHeGk4SExvbUpCcFZLNE90UFhoUmtvRXhSSnV5bXZSbHBrWTVWY2k1c2NqUGZub2tvSmNxcnZ6N0d6elRkVjlkd0JyT3lmSDhnMGVUZ1ByTzA0ekJYV2JBT3R1THVZVHZUR2pmMEUzOVpibEkyejlpSjhwUFRDYmF0WldjWktJd0pkZXktRVRKUlVtdElVNzRER1RPMTFyWXFuT1gxLVE?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4994,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.18,
+          "published": "08:19 28-Mar"
+        },
+        {
+          "title": "IPO Calendar: No fresh issues next week; Coal India subsidiary, 6 more companies set to debut - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYmNsVzdRSkRkaDVhVVAzZjhVZTdLV3pZLWJvaTNrT1VQSzhpb2NYSFE2ak02c1JQdW5WR2xQN0g5aUZrVEhBeGJtZF9jQWNHWHFKWTJjcXJCc2psTm81QmVkekNCUWdNVUNhSHJyTGYzUzdqRlh1ODlHZlFDXzF4ZEhTdElzVEFpb1NTdkVRM3VnejRUcl9MQVQ4TDBHb1ZYSlI1NnlxNUJMdGJyMnl5RDh0eXlrSmlxVVJBbG44MEs4SHhZR0tKWVZjWXpJM1l4eTVvUmUtUWZiazZtTkI1UTJXRFlGOVFNeUhGNWRWV1VPbW1TS3JRdU530gH6AUFVX3lxTE9iY2xXN1FKRGRoNWFVUDNmOFVlN0tXelktYm9pM2tPVVBLOGlvY1hIUTZqTTZzUlB1blZHbFA3SDlpRmtUSEF4Ym1kX2NBY0dYcUpZMmNxckJzamxObzVCZWR6Q0JRZ01VQ2FIcnJMZjNTN2pGWHU4OUdmUUNfMXhkSFN0SXNUQWlvU1N2RVEzdWd6NFRyX0xBVDhMMEdvVlhKUjU2eXE1Qkx0YnIyeXlEOHR5eWtKaXFVUkFsbjgwSzhIeFlHS0pZVmNZekkzWXh5NW9SZS1RZmJrNm1OQjVRMldEWUY5UU15SEY1ZFZXVU9tbVNLclF1Tnc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5198,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.1,
+          "published": "06:26 28-Mar"
+        },
+        {
+          "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.01,
+          "published": "04:09 28-Mar"
+        }
+      ]
+    },
+    "TCS": {
+      "signal": "WATCH",
+      "score": -0.4364,
+      "confidence": 0.233,
+      "news_count": 4,
+      "summary": "TCS shows a WATCH signal (score: -0.44) based on 4 news items from Google News. Sentiment is broadly negative. Top headlines: BSE, NSE Remain Shut For Ram Navami - BW Businessworld; HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx; Wall Street sell-off, AI scare for IT stocks sink Sensex 1,069 pts - MSN.",
+      "price": {
+        "symbol": "TCS",
+        "current_price": 2389.8,
+        "previous_close": 2377.4,
+        "day_high": 2422.1,
+        "day_low": 2385.0,
+        "volume": 4976257,
+        "avg_volume": 3600087,
+        "market_cap": 8646505267200,
+        "pe_ratio": 18.115524,
+        "52w_high": 3710.0,
+        "52w_low": 2350.2,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "TCS",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:57:51.922319+00:00"
+      },
+      "top_news": [
+        {
+          "title": "BSE, NSE Remain Shut For Ram Navami - BW Businessworld",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa051TUUxYzdOQzNJX2Jxc1V3TXpLOXd4NGNiam5JUFFlWTRkRWdvYUtOLUxyUS1lczQyRHRETGgxQ2Z5VkpyS2UzQmRIeUtjOWpjZ1dudGtNTnhCdmVNNDI0Z1EzRXFJVDV6WXN4RHZaSXl0WnR5TklfM2x0b0I3a0NPMFc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3909,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.82,
+          "published": "23:37 28-Mar"
+        },
+        {
+          "title": "HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2t5ajFaaktzLUotOW5QY1JHVWtmUHNDdjVEZlRuUW5HWHlIaHVYRHlEbjE0MHgyTVc1N3NHeXlrbHpoWHZFdnR4S0dyZ0NlVHhoNHlvQUI3MG43T0dSR0FWeFd6OGsybzhkMURISERVN0R2MFo4RDEtNlJnUmpldU1Rd0RTYU82REJVcHJRUWNMWE1KS25Ia2ppak5seEk3d3ZTOHZyTVR6Q09ucG5qZ0tfWmJkWWVjZUhVME1YdU04ei1VVXh3?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4561,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.57,
+          "published": "17:36 28-Mar"
+        },
+        {
+          "title": "Wall Street sell-off, AI scare for IT stocks sink Sensex 1,069 pts - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNM0FEb0tXTzdfNmdBZkJrQm5GdENRR3lZSnYzWGZkS0Z5XzhOVGdBb3Ziay1qa25SQXI4UGk1RW1kd2JjX2czQTUyUE5vSWZPZXhNUHBtdF9rdHRTMjVpT1EzNEdDMDFQM0FHbzhJOS1pQ0JOYUFybzJGSy1fUkNjd3RxakItN3hqT1g4NktCXzhEbjBrOFpfcW9SNUR1NnZzWmgwRWlEbmptVnBLNnU3UVljRnlTLUlyRjlBREtzTGhpRWR2U3lFOU56dkVoQ1Uya2pYQUM5TThZNDNRV2RzU0E5d0prYTk5MFFqNVRfV0xxalpwbllYR2J6dnVrZF90N0dDTFFxbjhuR1RFNjE3TWw3ZXZJbzNRUi0zc1JTVHZQZXVJY0ZwTWhTV1NwTTlpaHY2TlhjcVkxcS1LbHdsM3lEazg1S1I0a0pHZ0w4aG5KLV9HQWhyOTg2cW03SGtETjNiaDNybDNvNTNIM21rYzVR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.7091,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.11,
+          "published": "06:32 28-Mar"
+        },
+        {
+          "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.01,
+          "published": "04:09 28-Mar"
+        }
+      ]
+    },
+    "INFY": {
+      "signal": "WATCH",
+      "score": -0.4156,
+      "confidence": 0.187,
+      "news_count": 3,
+      "summary": "INFY shows a WATCH signal (score: -0.42) based on 3 news items from Google News. Sentiment is broadly negative. Top headlines: BSE, NSE Remain Shut For Ram Navami - BW Businessworld; HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx; Silver lining to market crash? Analysts say Nifty now at fair valuations after 9.",
+      "price": {
+        "symbol": "INFY",
+        "current_price": 1269.7,
+        "previous_close": 1279.1,
+        "day_high": 1294.8,
+        "day_low": 1263.2,
+        "volume": 13087754,
+        "avg_volume": 11221460,
+        "market_cap": 5137977311232,
+        "pe_ratio": 17.513103,
+        "52w_high": 1728.0,
+        "52w_low": 1215.1,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {
+        "symbol": "INFY",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:57:50.541491+00:00"
+      },
+      "top_news": [
+        {
+          "title": "BSE, NSE Remain Shut For Ram Navami - BW Businessworld",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa051TUUxYzdOQzNJX2Jxc1V3TXpLOXd4NGNiam5JUFFlWTRkRWdvYUtOLUxyUS1lczQyRHRETGgxQ2Z5VkpyS2UzQmRIeUtjOWpjZ1dudGtNTnhCdmVNNDI0Z1EzRXFJVDV6WXN4RHZaSXl0WnR5TklfM2x0b0I3a0NPMFc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3909,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.82,
+          "published": "23:37 28-Mar"
+        },
+        {
+          "title": "HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2t5ajFaaktzLUotOW5QY1JHVWtmUHNDdjVEZlRuUW5HWHlIaHVYRHlEbjE0MHgyTVc1N3NHeXlrbHpoWHZFdnR4S0dyZ0NlVHhoNHlvQUI3MG43T0dSR0FWeFd6OGsybzhkMURISERVN0R2MFo4RDEtNlJnUmpldU1Rd0RTYU82REJVcHJRUWNMWE1KS25Ia2ppak5seEk3d3ZTOHZyTVR6Q09ucG5qZ0tfWmJkWWVjZUhVME1YdU04ei1VVXh3?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4561,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.57,
+          "published": "17:36 28-Mar"
+        },
+        {
+          "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.01,
+          "published": "04:09 28-Mar"
+        }
+      ]
+    },
+    "HDFCBANK": {
+      "signal": "WATCH",
+      "score": -0.4941,
+      "confidence": 0.27,
+      "news_count": 10,
+      "summary": "HDFCBANK shows a WATCH signal (score: -0.49) based on 10 news items from Google News. Sentiment is broadly negative. Top headlines: Stock market open for only 3 days this week. Anand James on how to trade Nifty -; Market recap: Mcap of five of top-10 most valued firms erodes by Rs 1 lakh cr; H; FIIs sell Indian equities worth Rs 1.14 lakh crore in March; 2026 outflow balloo.",
+      "price": {
+        "symbol": "HDFCBANK",
+        "current_price": 756.2,
+        "previous_close": 782.3,
+        "day_high": 774.9,
+        "day_low": 754.55,
+        "volume": 65471707,
+        "avg_volume": 34341753,
+        "market_cap": 11640412045312,
+        "pe_ratio": 16.864407,
+        "52w_high": 1020.5,
+        "52w_low": 754.55,
+        "sector": "Financial Services",
+        "industry": "Banks - Regional"
+      },
+      "options": {
+        "symbol": "HDFCBANK",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:57:52.805950+00:00"
+      },
+      "top_news": [
+        {
+          "title": "Stock market open for only 3 days this week. Anand James on how to trade Nifty - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdWVGVlpSQ2k1WmJpZnRCUUJzTW5FYzg0aWZmb2h0S1l0aTBpamFCblBURm5jUnlxT0hWSUdmWHd0c2o0dk5sUW94NjFQdXo3b3NZYjFaN3hSUGJWcXpEQVAzcEd1RnQwX2o0SUl6QVhYZGgzUHk4V3lyOVltazZ6RXQ3YmpvbTY5T2dVaHVKRTBNQkwxT0lXZFIzeTQzU2pMLWo0Q1g5Q0Y4QW56NnF5NEZ0ZjdEVjZUNEc5RHZ2RmltRFc3dHVJRExkeXVXQVNpdHluSGRKUjJ2OWwxOGhaT3JkekdpcXJFMjFF0gHrAUFVX3lxTE91ZUZWWlJDaTVaYmlmdEJRQnNNbkVjODRpZmZvaHRLWXRpMGlqYUJuUFRGbmNSeXFPSFZJR2ZYd3RzajR2TmxRb3g2MVB1ejdvc1liMVo3eFJQYlZxekRBUDNwR3VGdDBfajRJSXpBWFhkaDNQeThXeXI5WW1rNnpFdDdiam9tNjlPZ1VodUpFME1CTDFPSVdkUjN5NDNTakwtajRDWDlDRjhBbno2cXk0RnRmN0RWNlQ0RzlEdnZGaW1EVzd0dUlETGR5dVdBU2l0eW5IZEpSMnY5bDE4aFpPcmR6R2lxckUyMUU?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.3471,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.99,
+          "published": "03:40 29-Mar"
+        },
+        {
+          "title": "Market recap: Mcap of five of top-10 most valued firms erodes by Rs 1 lakh cr; HDFC Bank biggest laggard - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNNXdiNjJtWjA1WEtVb0FCNFlINnBvQy1TdkEtazBTQnlXbGR0V05PLWFMY0VVQWlrVnF3Q24zZVJram0xcUwtRGQwak1DZXZ3Umgtb0pnTUxwZm1SczA2NHdnZlJNMmxMY1h1bnF0bFgxaTlJMy1nSXdiMWpKMXRteVFsTFFRbEpIaUJPYTFxN3JNMkRKM2htd0lpMUZOc1psRWFIVmgxdlpnMUNqSExUaFlZVWdaZ2kxWk5WTDhxcC1MMVJqTWdrQ241SjNaZ3lSajZ6OHplS3B3YS1jZ1pPeHcxa1I5Q3RXaVQ5aUhHNWxwZlE3MG9QRmhSdEh4Tm4zZU15eXd4MGVWdlBtX0lpaTBCNF9wUmxqV2VRU2dEd1dCVmYzRGM1U2NVOS1ibUhaSVJjcUptS1VFNG5sV2tzQkRnU2VsTzIxUmhjSWw4R21VRUxGUFp6MnZDN0xNVEl5NzJDMEZzRE02NnZObktOLXl2RHgzUE5EM1kwd0U5aEdEam5wdEcxOEdRR1BnOEN1?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.6233,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.44,
+          "published": "14:28 28-Mar"
+        },
+        {
+          "title": "FIIs sell Indian equities worth Rs 1.14 lakh crore in March; 2026 outflow balloons to Rs 1.27 lakh crore - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMEU2RmhtakdqZlpxQmdSdDdhbmt0c05vWFNvc21Xa1lwMF9HZTB4bm9kZUg3NWhlWmREcDZsOVEyQTRWX2FYdlBNWmJJSkp1d3RETjgxakpRc1NsQzFKSXQxTVp5ckltUGU4UjdiRXE0eUw2dXQwS1p4dEtNZXFSZV9OV1hvZEwzbUFQRVlrcllURUQwam9ER1g2Vm9RWWRwM1FzQ1BDM2gtVjdFUDBMd3hkYlBlNm5Mbkc0RlJydEgzbzJ3NGtmSGVhVmhPdzNEem9fYWJkeTNoeVBBZEJ5ZnAxWUVwUTFkMkZvMEtEbjV1cHItNzBFajZ0OGo5ZUlGd2ozUFNaYzUzenAwOGfSAY4CQVVfeXFMTzBFNkZobWpHamZacUJnUnQ3YW5rdHNOb1hTb3NtV2tZcDBfR2UweG5vZGVINzVoZVpkRHA2bDlRMkE0Vl9hWHZQTVpiSUpKdXd0RE44MWpKUXNTbEMxSkl0MU1aeXJJbVBlOFI3YkVxNHlMNnV0MEtaeHRLTWVxUmVfTldYb2RMM21BUEVZa3JZVEVEMGpvREdYNlZvUVlkcDNRc0NQQzNoLVY3RVAwTHd4ZGJQZTZuTG5HNEZScnRIM28ydzRrZkhlYVZoT3czRHpvX2FiZHkzaHlQQWRCeWZwMVlFcFExZDJGbzBLRG41dXByLTcwRWo2dDhqOWVJRndqM1BTWmM1M3pwMDhn?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.6535,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.32,
+          "published": "11:41 28-Mar"
+        },
+        {
+          "title": "Info Edge commits Rs 250 cr in deep-tech AIF; exits Shopkirana via share-swap deal with TIPL - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTXFPTm51RTEzZXIwQmNXM2JDZV84Y3NTeE95ZkNXeFpDWDU5NU1LWEJmOC1QX1lfLXkybEw3MDdHQmJNZmROYkNJTFRzdXBSNFRLWHVrUXJwc3lqSXE1enN4eTZralJEa21CV1VWQzhrc1dYeVQ3Q3g2RE1FOWQ4MFJFUFE5bTJHMk5LTzhPc19QSktRQUd6N0lhZURFWUNqQ1BkZTZHRVFiU1B0a0pELTlGa3JQM3FDb0VLNXFKc2Q3SzREN1diNUQ3djUydHRjeUxQVEthSTk3V28xd2t1TldtTzhobWRleXRFRFFqSWgxdlY2bThXQnZ6a2pqZ9IB_gFBVV95cUxOTXFPTm51RTEzZXIwQmNXM2JDZV84Y3NTeE95ZkNXeFpDWDU5NU1LWEJmOC1QX1lfLXkybEw3MDdHQmJNZmROYkNJTFRzdXBSNFRLWHVrUXJwc3lqSXE1enN4eTZralJEa21CV1VWQzhrc1dYeVQ3Q3g2RE1FOWQ4MFJFUFE5bTJHMk5LTzhPc19QSktRQUd6N0lhZURFWUNqQ1BkZTZHRVFiU1B0a0pELTlGa3JQM3FDb0VLNXFKc2Q3SzREN1diNUQ3djUydHRjeUxQVEthSTk3V28xd2t1TldtTzhobWRleXRFRFFqSWgxdlY2bThXQnZ6a2pqZw?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5241,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.31,
+          "published": "11:20 28-Mar"
+        },
+        {
+          "title": "Dalal Street Week Ahead: Avoid aggressive long positions; focus on capital preservation - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYThQSVRvZ1F4LUJtM3EwRjdfSzhkVDZMYm5WWk5kTzZyZTBtS0V5OEQ4ZU5Ua0dTWVk4NlRyZWRZOG9tQ05yWF9VMVlEcEJfMUdsMmJvOGIyQVhXZlpjWUQ4TXdZNFRvUVJiTllMZU5YRVBrZWNiM0JiNjJhMUlMMkZMNHN0b3o2cHlaV2FtY0xFV1NaWm02Tzh1YkppVjRsMkJUczRmbFBKRGJ4ZDB2LWtlN2w2QlVyMHdadU1ja1kzZ05JXzQxWXYtUFQwNDF3VTY1ZUYwZWFFWklNcGNQak42RHBfcy00eXU5dl9wbXE4VUdndmfSAfYBQVVfeXFMT2E4UElUb2dReC1CbTNxMEY3X0s4ZFQ2TGJuVlpOZE82cmUwbUtFeThEOGVOVGtHU1lZODZUcmVkWThvbUNOclhfVTFZRHBCXzFHbDJibzhiMkFYV2ZaY1lEOE13WTRUb1FSYk5ZTGVOWEVQa2VjYjNCYjYyYTFJTDJGTDRzdG96NnB5WldhbWNMRVdTWlptNk84dWJKaVY0bDJCVHM0ZmxQSkRieGQwdi1rZTdsNkJVcjB3WnVNY2tZM2dOSV80MVl2LVBUMDQxd1U2NWVGMGVhRVpJTXBjUGpONkRwX3MtNHl1OXZfcG1xOFVHZ3Zn?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5432,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.23,
+          "published": "09:34 28-Mar"
+        },
+        {
+          "title": "F&O Talk | Sudeep Shah on why cash market trade better versus derivatives, for now. Strategy on HEG, IDBI, - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNl9UWDNUay1ST0hLQ3FjU2NFWjU0OG9IaTh6dXo2dExoMENkVFRIdlZndmF0Vm5xVVBwLXJiX1VPSkNzdXg0NHY1RGRmWmUteEZKTGRGdWlmRGVfeTNBQkNvN1N0YUNqcjQtUVJXMm52ckVTbGtoN2FFWDJnTnExREFpUHhxbmFDekJTTUlyVWJEMThlbWRkdmdxak9nZURpSk9NN1BEZ1FFcE1qSGdva2VfSkJyVnVsQWNfVy14Z0F2S1FsSGhXWUVSR3RBdzkwSlU4azNaYnNJODkyTW16NFltV3dFSU5YSjBEcTlnd3c5U19ZUkJDS0hYUjQ1eVVqVGxXN1FQcV8wTHJLYW5TaGJBbXJHSElib0tz0gGbAkFVX3lxTE82X1RYM1RrLVJPSEtDcWNTY0VaNTQ4b0hpOHp1ejZ0TGgwQ2RUVEh2Vmd2YXRWbnFVUHAtcmJfVU9KQ3N1eDQ0djVEZGZaZS14RkpMZEZ1aWZEZV95M0FCQ283U3RhQ2pyNC1RUlcybnZyRVNsa2g3YUVYMmdOcTFEQWlQeHFuYUN6QlNNSXJVYkQxOGVtZGR2Z3FqT2dlRGlKT003UERnUUVwTWpIZ29rZV9KQnJWdWxBY19XLXhnQXZLUWxIaFdZRVJHdEF3OTBKVThrM1pic0k4OTJNbXo0WW1Xd0VJTlhKMERxOWd3dzlTX1lSQkNLSFhSNDV5VWpUbFc3UVBxXzBMckthblNoYkFtckdISWJvS3M?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4874,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.23,
+          "published": "09:26 28-Mar"
+        },
+        {
+          "title": "Charts signal more pain ahead for Nifty; select stocks still offer tactical opportunities: Nagaraj Shetti - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ2QzNnU3ZGRBWkFubW5XYjl3eDltNHlUT3Q0cGc3LUp5NFRQMUNQemFvU2hLMUlVNzk1M3lsNU9VRlpVd3h2Tm04QkxEUmVMWXVxQUNPSG5pMjAyVnFuUWhHZl85ZmxsS1RFbExBQVIybGpMaWl6NHVsZ3RqZWVHR2p1eURXekRsWEZuc29oajhIX1o1Q1FSLTBVZHhhTS1qRTJZTmRJQmZhSFZwcG82aHpPSzRBZ3NIMDZyLUFPYUFLN1FiWmVXb0VnUWpVam9aLTlLYU1HWG9EaU1SenBFcnJHN0h1RHljVFozaVE2NzBkaGFSUHBDLTNzNllPaG42dG93QkxyREZpX1RUb1HSAY4CQVVfeXFMTUNkMzZ1N2RkQVpBbm1uV2I5d3g5bTR5VE90NHBnNy1KeTRUUDFDUHphb1NoSzFJVTc5NTN5bDVPVUZaVXd4dk5tOEJMRFJlTFl1cUFDT0huaTIwMlZxblFoR2ZfOWZsbEtURWxMQUFSMmxqTGlpejR1bGd0amVlR0dqdXlEV3pEbFhGbnNvaGo4SF9aNUNRUi0wVWR4YU0takUyWU5kSUJmYUhWcHBvNmh6T0s0QWdzSDA2ci1BT2FBSzdRYlplV29FZ1FqVWpvWi05S2FNR1hvRGlNUnpwRXJyRzdIdUR5Y1RaM2lRNjcwZGhhUlBwQy0zczZZT2huNnRvd0JMckRGaV9UVG9R?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5566,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.18,
+          "published": "08:20 28-Mar"
+        },
+        {
+          "title": "IPO Calendar: No fresh issues next week; Coal India subsidiary, 6 more companies set to debut - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYmNsVzdRSkRkaDVhVVAzZjhVZTdLV3pZLWJvaTNrT1VQSzhpb2NYSFE2ak02c1JQdW5WR2xQN0g5aUZrVEhBeGJtZF9jQWNHWHFKWTJjcXJCc2psTm81QmVkekNCUWdNVUNhSHJyTGYzUzdqRlh1ODlHZlFDXzF4ZEhTdElzVEFpb1NTdkVRM3VnejRUcl9MQVQ4TDBHb1ZYSlI1NnlxNUJMdGJyMnl5RDh0eXlrSmlxVVJBbG44MEs4SHhZR0tKWVZjWXpJM1l4eTVvUmUtUWZiazZtTkI1UTJXRFlGOVFNeUhGNWRWV1VPbW1TS3JRdU530gH6AUFVX3lxTE9iY2xXN1FKRGRoNWFVUDNmOFVlN0tXelktYm9pM2tPVVBLOGlvY1hIUTZqTTZzUlB1blZHbFA3SDlpRmtUSEF4Ym1kX2NBY0dYcUpZMmNxckJzamxObzVCZWR6Q0JRZ01VQ2FIcnJMZjNTN2pGWHU4OUdmUUNfMXhkSFN0SXNUQWlvU1N2RVEzdWd6NFRyX0xBVDhMMEdvVlhKUjU2eXE1Qkx0YnIyeXlEOHR5eWtKaXFVUkFsbjgwSzhIeFlHS0pZVmNZekkzWXh5NW9SZS1RZmJrNm1OQjVRMldEWUY5UU15SEY1ZFZXVU9tbVNLclF1Tnc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5199,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.1,
+          "published": "06:26 28-Mar"
+        },
+        {
+          "title": "Stock market open or closed tomorrow for Ram Navami 2026? NSE, BSE holiday on Thursday? Details - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOS01XZml3aFhsLUFjZFN2ZU1tU0MxeUN5WnZtN1lxeC1Ja2V2XzNKZklkRFN5ZXJQbGJJNTd1QjBEUnhINkkxY1RqRV91ajltRHVKd3RtV0NQRUstR2pFRWFZRG15dVR4MlByZEpmMkxzaXBKdWFIRVk4NlAwekhBZUhTUlJaSVBfZzdoN2FYalk4dndzRFVvNWR3VkNraUtGUHo4T3Nmb0dlMGlIWEV5UUFzc1EwVjRuNExkZlJ3WmtQTURoelQ5THJJN2ZtbTdsXzhoVjdPRlQxR3NQRll4RDZHS0ZzeWJ5YnI3b2lPUFo2NHdZRV9hYV9CbXBrbE1lUmtr?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.5804,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.09,
+          "published": "06:07 28-Mar"
+        },
+        {
+          "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.01,
+          "published": "04:09 28-Mar"
+        }
+      ]
+    },
+    "ICICIBANK": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "ICICIBANK",
+        "current_price": 1233.8,
+        "previous_close": 1259.7,
+        "day_high": 1260.9,
+        "day_low": 1230.1,
+        "volume": 23629833,
+        "avg_volume": 14581032,
+        "market_cap": 8833807155200,
+        "pe_ratio": 16.834494,
+        "52w_high": 1500.0,
+        "52w_low": 1230.1,
+        "sector": "Financial Services",
+        "industry": "Banks - Regional"
+      },
+      "options": {
+        "symbol": "ICICIBANK",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:57:52.354003+00:00"
+      },
+      "top_news": []
+    },
+    "SBI": {
+      "signal": "WATCH",
+      "score": -0.4259,
+      "confidence": 0.288,
+      "news_count": 10,
+      "summary": "SBI shows a WATCH signal (score: -0.43) based on 10 news items from Google News. Sentiment is broadly negative. Top headlines: Why did stock market crash today? Rs 14 lakh crore wiped out! BSE Sensex ends ov; Canara Robeco Banking And Financial Services Fund - Regular Plan - financialexpr; HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx.",
+      "price": {
+        "symbol": "SBI",
+        "current_price": null,
+        "previous_close": null,
+        "day_high": null,
+        "day_low": null,
+        "volume": null,
+        "avg_volume": null,
+        "market_cap": null,
+        "pe_ratio": null,
+        "52w_high": null,
+        "52w_low": null,
+        "sector": "",
+        "industry": ""
+      },
+      "options": {
+        "symbol": "NIFTY",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:57:51.411561+00:00"
+      },
+      "top_news": [
+        {
+          "title": "Why did stock market crash today? Rs 14 lakh crore wiped out! BSE Sensex ends over 1,800 points down - top reasons for fall - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaTRoTXcxZVJqNEFvcVlvTlFSc0tSd1hyZ1kzYnNwRW1XSm05RExQODhmMW05WWVGam5GQ0diVlcyVmpaYTFjX09MbE5aMFpQWlFPV3NXd01CeEFyWG1ETUNEYXV4dU5kdTJLWU1QMXdNMnI2MzU2NlFnX3ppejBkZjZVQWx6YTVkcEpDUnhwdTI2MEtEa2dxN1liamVZWmJMX19LUWFTTVhIYTl0N0tWV2ZTdlhpUG5SZk9iZTNNaHhobllscHNtVFdUVGk1Wk1sX3QxYkVLb25sMjJ3WmQ4Zk52VWpVUTc2OW9yb0YxYU5XaVhMZk1YMUp6ZU0yUmJwUmZ5eHZGOEMtaDJ3UFV4QVdia2tRS3dtNFhwMg?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.4846,
+          "reason": "Rule-based: 0\u2191 2\u2193 signals, 0 impact keywords",
+          "freshness": 0.88,
+          "published": "01:10 29-Mar"
+        },
+        {
+          "title": "Canara Robeco Banking And Financial Services Fund - Regular Plan - financialexpress.com",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPenB1SjNlYk1xanZBYk1CcHpfTGxpTF9iRzZLaE43dTFjM1BOQWI2RlhaNXRHbF9qb1BsckdYaUFHNnNsTVhtU0E5ZTE1RlpXdzJtOVNCcnZqOTJHQlNnRUJuWTZzVjlMOHQ2N0tSU3Z2MDc1STNKREtnVnk0V3Q0WVdXRXRtbUFZYnJJa05RZFRPN3lERll1OVpzTEMxLVBXcnhweS1vQUNadmhHRnA1NnpWNlV3RWdKcG1IZFZkMloyVTNjZFE?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": -0.8,
+          "final_score": -0.5595,
+          "reason": "Rule-based: 0\u2191 1\u2193 signals, 0 impact keywords",
+          "freshness": 0.68,
+          "published": "20:21 28-Mar"
+        },
+        {
+          "title": "HFCL Limited Announces Extra-Ordinary General Meeting for April 24, 2026 - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2t5ajFaaktzLUotOW5QY1JHVWtmUHNDdjVEZlRuUW5HWHlIaHVYRHlEbjE0MHgyTVc1N3NHeXlrbHpoWHZFdnR4S0dyZ0NlVHhoNHlvQUI3MG43T0dSR0FWeFd6OGsybzhkMURISERVN0R2MFo4RDEtNlJnUmpldU1Rd0RTYU82REJVcHJRUWNMWE1KS25Ia2ppak5seEk3d3ZTOHZyTVR6Q09ucG5qZ0tfWmJkWWVjZUhVME1YdU04ei1VVXh3?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4562,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.57,
+          "published": "17:36 28-Mar"
+        },
+        {
+          "title": "MedPlus Health Services Schedules Board Meeting for May 29, 2026 to Consider Q4FY26 Financial Results - scanx.trade",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb1NPQUFpNFppOFhoNUZYNHNNM09WaTZHdkp4WEpwc1JhY1lWbkxDVzFDVnNxVTUtQUlQeUJ4YWdqdFgxM01SUVZZTmJ2SmZYazNzd0ZHNFV5Y2hJdW1hRUwybUdKNnFhc2hqNm5oU2hYSU5EYjhqalVXVXE4RHJha2g1MThkUWFkSW5SSHJHRE00OVgzZElGZkdHcF9KT2U0MjA4WTdiUE12c0xucW9Nb1FaRUdHX1kyTWRqWkFFc1NvamhrbzNBeXMwd1VKV0t6cVUzMk5lblZrQTMzN1Uya2RGanJkcDBicmo5WjNR?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4096,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.53,
+          "published": "16:37 28-Mar"
+        },
+        {
+          "title": "Chartist Talk: Will Emcure Pharma, HEG, Graphite India, and Anthem Biosciences extend Friday\u2019s rally?... - Moneycontrol.com",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQV0F4dHpzNWFfcm5mQ25RampkVHRfSWZUUjN2WjNJVmdqTklJSDhuRVhHcE0xZ0JrNERiUXl6TXN5VDEyWDZCTkVVTk0wUG4zWU9XYk00RDBSRmlrekxUem55VnA3ZjB1VW0yajZ2ZFRhcjByMnJ4LTJBY2xsTXd0ckh6LWI4WkJ5UzZ0aUdzRHVJcU1NVVVxNjVSZDhkRnZhVlpiLVdkYktRRDFmOS03NS1MbnNPVXRGajBzWmhLY1MtRUV5dkk2bTBia3hyM1lNbjhRbTlYdVBiR2QwT1ZvQkhYcGpkNkxfWlNsd1pyZElGcEQyU0J3SWF0M1pNTUd5Qkh5a3c5N0JnQ1JSdWJN0gGUAkFVX3lxTFBoZ25adlkwM1pWNUNfeWFKUm1qMTZJX3BiQjNtYjlMUHN6NmFQQjFIcm40enV6MHFvVEE0Y3dnU01NcUR4cnBWa3pQTDVzUXotVDRXcDlaNDBET3ROamYtWWFXZUJXWmZ6OVZHU3IwYUdqdUllbjB2cjVRMjdITW4tSF9vckhReXZkQk04SU50by1uakZGZURXdjQxeUZ5X3JuLVM1cTNHT3c0X1c2SUt2RTBYTDBIOEktUkRPdTdsRk05eE9fRE55TC1PWGpEUHhCellMSE1oY1VMNzhWX01SemZ3MVhKczN3Nm8yRTMyeG4xVEVTMFB4NWFNWDJQNnBQYWhQb2pmanl1bk9HV2tKMmZsTA?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.8,
+          "final_score": -0.1889,
+          "reason": "Rule-based: 1\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.91,
+          "published": "01:46 29-Mar"
+        },
+        {
+          "title": "SBI, Dr Reddys Labs, NMDC, Syngene: How to trade these buzzing stocks - MSN",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlpwNDN3dUQxTGtMbFVSWTU5eXAzVmZvQktYYnBIZ25sRmZlY1pWeF9ObW5Xd1Y4cWl4aXJhR2hyWWIzUktad1hmRlBYWVFnVjZGeVJGa2R5M2hQUm01MEhxb1I2MFhxOGxZbDJNRjlXdnZKNUN1aVdENTdac2I4ZmRNSVJ5c00tTVdpQVU0cVVuSldtMUxnZDJpaFdLNWZHaWNteGJKbE10TjZ4NnRWejhXMGVWNWVJWWJfU1luc0E0bUc0enMwM3NaX2hKektNYTRxdg?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4601,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.36,
+          "published": "12:44 28-Mar"
+        },
+        {
+          "title": "JSW Steel, Coal India, Paytm, Sammaan Capital, Thermax among stocks in focus next week; here\u2019s why - Business Today",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdHYtV1lOUHlETjZLNXN5RTM3bzRXSWRrN0hrYWdhMHA2UXVweG9zcEFoaHgwLURVYzA1WGNSWTI0Tk1JUDZjalBhRGlJd1BDUVlVWkFoQWFLTEZIVWZoYWRSc1dUV0oyaG83d2ZXaGczbnh6ZWU1NXk1RkxXQVdseDZkYXFFdTNKZ1AteC1EcTBhRHRzbm84YVYxSExaTkF6ZUJVemViOWM5VWhkbWdwQzcyU053SGhnNC1zcHVDMUkwWDRONmRtdzZYLWpOdENidjdaYkZISTRGWEdoeEpqLXNPelNwLWxrU0JyZGp4ZkpOZ9IB9wFBVV95cUxOeXl1X2F1UTIxUHVQczVxQzgxNEVGOU1RVFpuMThMUlZMWHQ2X0F5aDhOUC16a1Vyb0pkQjVGa0YweC1uLWVSdGN0Y1lTM0NxNktfTmRmdDJkeTQyY09zdjNJaFhxR29DS0FHUEZyNDVBSmI2S0VvUzRRVTFKeDRaU1JBVGNuMHYwNXdraG1mc1d6Y0NlLVZLUnhqU1RjdjF3UXB1U2xwSGozbTF5YzZiLVc0cl9IcWhDdHo4dmV0TEl6TG5HaE5KdXVtSW9iV3J3cnNENi1faTVwVHdyWnFzSFF2SU9QazMzZjBFc1RvelNrSmlqS0pv?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.52,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.32,
+          "published": "11:42 28-Mar"
+        },
+        {
+          "title": "F&O Talk | Sudeep Shah on why cash market trade better versus derivatives, for now. Strategy on HEG, IDBI, - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNl9UWDNUay1ST0hLQ3FjU2NFWjU0OG9IaTh6dXo2dExoMENkVFRIdlZndmF0Vm5xVVBwLXJiX1VPSkNzdXg0NHY1RGRmWmUteEZKTGRGdWlmRGVfeTNBQkNvN1N0YUNqcjQtUVJXMm52ckVTbGtoN2FFWDJnTnExREFpUHhxbmFDekJTTUlyVWJEMThlbWRkdmdxak9nZURpSk9NN1BEZ1FFcE1qSGdva2VfSkJyVnVsQWNfVy14Z0F2S1FsSGhXWUVSR3RBdzkwSlU4azNaYnNJODkyTW16NFltV3dFSU5YSjBEcTlnd3c5U19ZUkJDS0hYUjQ1eVVqVGxXN1FQcV8wTHJLYW5TaGJBbXJHSElib0tz0gGbAkFVX3lxTE82X1RYM1RrLVJPSEtDcWNTY0VaNTQ4b0hpOHp1ejZ0TGgwQ2RUVEh2Vmd2YXRWbnFVUHAtcmJfVU9KQ3N1eDQ0djVEZGZaZS14RkpMZEZ1aWZEZV95M0FCQ283U3RhQ2pyNC1RUlcybnZyRVNsa2g3YUVYMmdOcTFEQWlQeHFuYUN6QlNNSXJVYkQxOGVtZGR2Z3FqT2dlRGlKT003UERnUUVwTWpIZ29rZV9KQnJWdWxBY19XLXhnQXZLUWxIaFdZRVJHdEF3OTBKVThrM1pic0k4OTJNbXo0WW1Xd0VJTlhKMERxOWd3dzlTX1lSQkNLSFhSNDV5VWpUbFc3UVBxXzBMckthblNoYkFtckdISWJvS3M?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.4875,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.23,
+          "published": "09:26 28-Mar"
+        },
+        {
+          "title": "IPO Calendar: No fresh issues next week; Coal India subsidiary, 6 more companies set to debut - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYmNsVzdRSkRkaDVhVVAzZjhVZTdLV3pZLWJvaTNrT1VQSzhpb2NYSFE2ak02c1JQdW5WR2xQN0g5aUZrVEhBeGJtZF9jQWNHWHFKWTJjcXJCc2psTm81QmVkekNCUWdNVUNhSHJyTGYzUzdqRlh1ODlHZlFDXzF4ZEhTdElzVEFpb1NTdkVRM3VnejRUcl9MQVQ4TDBHb1ZYSlI1NnlxNUJMdGJyMnl5RDh0eXlrSmlxVVJBbG44MEs4SHhZR0tKWVZjWXpJM1l4eTVvUmUtUWZiazZtTkI1UTJXRFlGOVFNeUhGNWRWV1VPbW1TS3JRdU530gH6AUFVX3lxTE9iY2xXN1FKRGRoNWFVUDNmOFVlN0tXelktYm9pM2tPVVBLOGlvY1hIUTZqTTZzUlB1blZHbFA3SDlpRmtUSEF4Ym1kX2NBY0dYcUpZMmNxckJzamxObzVCZWR6Q0JRZ01VQ2FIcnJMZjNTN2pGWHU4OUdmUUNfMXhkSFN0SXNUQWlvU1N2RVEzdWd6NFRyX0xBVDhMMEdvVlhKUjU2eXE1Qkx0YnIyeXlEOHR5eWtKaXFVUkFsbjgwSzhIeFlHS0pZVmNZekkzWXh5NW9SZS1RZmJrNm1OQjVRMldEWUY5UU15SEY1ZFZXVU9tbVNLclF1Tnc?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": -0.52,
+          "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+          "freshness": 0.1,
+          "published": "06:26 28-Mar"
+        },
+        {
+          "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.0,
+          "final_score": 0.0,
+          "reason": "",
+          "freshness": 0.01,
+          "published": "04:09 28-Mar"
+        }
+      ]
+    },
+    "WIPRO": {
+      "signal": "NEUTRAL",
+      "score": 0.0,
+      "confidence": 0.0,
+      "news_count": 0,
+      "summary": "No recent news found.",
+      "price": {
+        "symbol": "WIPRO",
+        "current_price": 191.6,
+        "previous_close": 189.05,
+        "day_high": 192.29,
+        "day_low": 187.9,
+        "volume": 26266400,
+        "avg_volume": 15114011,
+        "market_cap": 2008954699776,
+        "pe_ratio": 15.17023,
+        "52w_high": 274.7,
+        "52w_low": 187.68,
+        "sector": "Technology",
+        "industry": "Information Technology Services"
+      },
+      "options": {},
+      "top_news": []
+    },
+    "HINDUNILVR": {
+      "signal": "NEUTRAL",
+      "score": -0.241,
+      "confidence": 0.37,
+      "news_count": 1,
+      "summary": "HINDUNILVR shows a NEUTRAL signal (score: -0.24) based on 1 news items from Google News. Sentiment is broadly negative. Top headlines: Hindustan Unilever Ltd Stock: Defensive FMCG Leader Offering Stability and Growt.",
+      "price": {
+        "symbol": "HINDUNILVR",
+        "current_price": 2074.4,
+        "previous_close": 2134.8,
+        "day_high": 2127.0,
+        "day_low": 2069.5,
+        "volume": 2788899,
+        "avg_volume": 1556514,
+        "market_cap": 4874699800576,
+        "pe_ratio": 48.30927,
+        "52w_high": 2750.0,
+        "52w_low": 2069.0,
+        "sector": "Consumer Defensive",
+        "industry": "Household & Personal Products"
+      },
+      "options": {
+        "symbol": "NIFTY",
+        "underlying_value": 0,
+        "current_expiry": "",
+        "pcr": 0,
+        "total_ce_oi": 0,
+        "total_pe_oi": 0,
+        "sentiment": "BEARISH",
+        "fetched_at": "2026-03-29T03:57:51.411561+00:00"
+      },
+      "top_news": [
+        {
+          "title": "Hindustan Unilever Ltd Stock: Defensive FMCG Leader Offering Stability and Growth in India's Consume - AD HOC NEWS",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0o3R3QyRFRTZFRyN0FIRHdyRnpVZS0ycmRLRTJ5MlR6bVZmUkNEVVRnakFnalo0VTFnX3VfSWE5LWVOZHlFTWxnWGsxV056bEFnRDVMQmlraUNvVGx1YThyZFNoZjFKRWw4VWJLTmhLRk5uS3lGSmc3VkVSbHd6Wk14WlFYTEM0SnlBRWFydGRKazhnV3M4R1VWNVVwX2hrS0JGc1FQQkhpUVoyUnRNZmN6R3EwekFPSUtaRDZtR1ZLVTFweFgwaVNOWm8?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+          "sentiment": 0.8,
+          "final_score": -0.241,
+          "reason": "Rule-based: 1\u2191 0\u2193 signals, 0 impact keywords",
+          "freshness": 0.71,
+          "published": "20:58 28-Mar"
+        }
+      ]
+    }
+  },
+  "general_news": [
+    {
+      "title": "SBI Mutual Fund - SBI NIFTY 1D Rate Liquid ETF - Growth",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.8,
+      "final_score": 0.2812,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "Vedanta to split into five companies next month: Report",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-to-split-into-five-companies-next-month-report/articleshow/129874502.cms",
+      "sentiment": 0.8,
+      "final_score": 0.0635,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 2 impact keywords",
+      "freshness": 0.89,
+      "published": "06:53 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI NIFTY 1D Rate ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": 0.0337,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies ahead",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/silver-lining-to-market-crash-analysts-say-nifty-now-at-fair-valuations-after-9-march-selloff-what-lies-ahead/articleshow/129858631.cms",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.01,
+      "published": "09:39 28-Mar"
+    },
+    {
+      "title": "ETMarkets Smart Talk | Bharat investors to drive next growth wave in wealth management: Nilesh Naik",
+      "source": "ET RSS",
+      "url": "https://economictimes.indiatimes.com/markets/expert-view/etmarkets-smart-talk-bharat-investors-to-drive-next-growth-wave-in-wealth-management-nilesh-naik/articleshow/129858519.cms",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.0,
+      "published": "09:34 28-Mar"
+    },
+    {
+      "title": "Tesla, NVIDIA, Microsoft to Apple: Magnificent 7 stocks market cap crashes $1.72 trillion during US-Iran war",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/tesla-nvidia-microsoft-to-apple-magnificent-7-stocks-market-cap-crashes-1-72-trillion-during-us-iran-war-us-stocks-11774666243371.html",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.0,
+      "published": "09:34 28-Mar"
+    },
+    {
+      "title": "Silver lining to market crash? Analysts say Nifty now at fair valuations after 9% March selloff; what lies - The Economic Times",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXNTdnpzb1NDbXNLa0hEOGQzY291eGFMcmNFZkszazFjc1FoSHdGWExjbXNuYjBWVnhSU202QmZqcUl2MGNXX3JqM2JabzBnRUlORlRXVmpuNHVFTG5pNlhLaUNUenVyNDg2TUV2a0RNQk1aOWhzVjhjUGNwOThabFh0VkRMbTZFenpxcE4xai05TEM1Y3BoZkhFQ3VvTmQwUFIxNHdkV0FNQTRoQ0YyYUZ0UlVabVoxQWpvNVRCbEstTU13blljUGNXRU56VFJYVURfbTJpU29QTTNiNXNyY0RHdHNaenNmS2phTlc0SVJLeDViWGlZSHBGWVFqS0w4bXZpM1Frd3ZqZVhHQVVjMdIBlgJBVV95cUxOT2YtZGlhV2daX1llNHV1ZVA4RXk4U1Q1VHN6Njd2eDBJUEpZOGgzMktZT3Z6ODNtWXU5Tm1PNHNkbmRHQVZOQWxRanN3cW1TVHAxa1Q1ODBSZmFLVHJfbDUzdE1iWUhpUUMwMnhBZGk1ZzFsSG9MaUZKc0VGdmhJQy10blZZZ2NYZUZvLXBxVDZNMHdqZ1ZoeG1VbnhDUjh6dS1fUDFFeUJMVnd1UGZZekJMdDFHa3Q2WFQ2eEdGUC1aTWs2cm45NDE5dlUzeVFCWGxPRVhPSm9QTGFWZWJWSUpUaTYzUFotRUMxS2paakdSekRSMEhsQzZtMUF3V0Z2dmxJdllzSVlORHQ3NnFnWjYzMDF5QQ?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.01,
+      "published": "04:09 28-Mar"
+    },
+    {
+      "title": "Stock market holidays 2026: NSE, BSE closed for 3 days in next 6 days of March? Here's what you need to know - MSN",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVlFmWWV0NHczTzNHd2RsWHZtM3VTV05zTDlWTVVFbWRUQ1dZbGVFcEVqUXdKcHlsR2dCMVA4QURoeTdKUDBDNFFQVWpicXIwYWZCVWk4N21TYXVoMnZsSzhxUGhIT0Z1dmwxWWxnNzRETTZUWFd1WmRuRlJPZ090aXo4eFo2TlNDVDVWZVBZd0JwbVlZV2V1aGZhaV9XOWZfaVIzY1VIaXFJWEZsbVdkYzlFZ0o5bi1hLUVOb0pKLXR2XzN6cklteFVtbWJiOUp3dUM2U0VVMU5wbW9IR0R2NGl2NGhBTUlxLU5OZWh3?oc=5&hl=en-IN&gl=IN&ceid=IN:en",
+      "sentiment": 0.0,
+      "final_score": 0.0,
+      "reason": "",
+      "freshness": 0.04,
+      "published": "04:57 28-Mar"
+    },
+    {
+      "title": "SBI Funds Management IPO plan: How its mutual fund business rose to the top",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/ipo/sbi-mutual-fund-ipo-plan-how-it-became-india-largest-fund-house-11774687453377.html",
+      "sentiment": 0.8,
+      "final_score": -0.0009,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 1 impact keywords",
+      "freshness": 0.9,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "Ramky Infrastructure Limited",
+      "source": "NSE RSS",
+      "url": "https://nsearchives.nseindia.com/corporate/xbrl/CTW_533262_29320269816_CLOSURE_TRADING_WINDOW_WebXMLFile_20260329_090822445.xml",
+      "sentiment": 0.0,
+      "final_score": -0.0134,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.22,
+      "published": "09:08 29-Mar"
+    },
+    {
+      "title": "Stocks to buy under  \u20b9100: Sumeet Bagadia recommends three stocks to buy on Monday - 30 March 2026",
+      "source": "Mint RSS",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-100-sumeet-bagadia-recommends-three-stocks-to-buy-on-monday-30-march-2026-11774754947045.html",
+      "sentiment": 0.8,
+      "final_score": -0.0377,
+      "reason": "Rule-based: 1\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.0,
+      "published": "09:20 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series-6(3668 days)-RP-DP",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series-6(3668 days)-RP-G",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series - 6(3668 days) -DP-DP",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI Fixed Maturity Plan Series-6(3668 days)-DP-G",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI SILVER ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Nifty Midcap150 Momentum 50 ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI ETF Consumption",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI Nifty50 Equal Weight ETF",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI-ETF Nifty 50",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI-ETF 10 YEAR GILT",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - SBI - ETF Quality - SBI-ETF Quality",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund-SBI ETF IT",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI-ETF Nifty Next 50",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI-ETF Gold",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - DP-IDCW RO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - DP - IDCW PO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - DP - GO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - RP-IDCW RO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    },
+    {
+      "title": "SBI Mutual Fund - Magnum Hybrid Long Short Fund - RP-IDCW PO",
+      "source": "NSE RSS",
+      "url": "",
+      "sentiment": 0.0,
+      "final_score": -0.0455,
+      "reason": "Rule-based: 0\u2191 0\u2193 signals, 0 impact keywords",
+      "freshness": 1.13,
+      "published": "07:00 29-Mar"
+    }
+  ]
+}
